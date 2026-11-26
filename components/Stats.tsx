@@ -49,28 +49,34 @@ export function Stats() {
       </div>
       <section className="distribution">
         <h2>Shot distribution</h2>
-        <p>Solves by number of shots poured. Past rounds are practice.</p>
-        <ul>
-          {s.bins.map((count, i) => (
-            <li key={i}>
-              <span>
-                {i === 6
-                  ? "Missed"
-                  : i === 0
-                    ? "Zero-Shot"
-                    : i + " shot" + (i === 1 ? "" : "s")}
-              </span>
-              <div>
-                <i
-                  style={{
-                    width: (count / Math.max(1, ...s.bins)) * 100 + "%",
-                  }}
-                />
-              </div>
-              <b>{count}</b>
-            </li>
-          ))}
-        </ul>
+        {s.played ? (
+          <p>Solves by number of shots poured. Past rounds are practice.</p>
+        ) : (
+          <p>Finish a daily round to see your shot distribution here.</p>
+        )}
+        {s.played > 0 && (
+          <ul>
+            {s.bins.map((count, i) => (
+              <li key={i}>
+                <span>
+                  {i === 6
+                    ? "Missed"
+                    : i === 0
+                      ? "Zero-Shot"
+                      : i + " shot" + (i === 1 ? "" : "s")}
+                </span>
+                <div>
+                  <i
+                    style={{
+                      width: (count / Math.max(1, ...s.bins)) * 100 + "%",
+                    }}
+                  />
+                </div>
+                <b>{count}</b>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
       <section className="shelf">
         <h2>Your reading tab</h2>

@@ -4,6 +4,7 @@ export type IconName =
   | "book"
   | "search"
   | "github"
+  | "person"
   | "calendar"
   | "lock"
   | "check"
@@ -13,6 +14,12 @@ export type IconName =
   | "chevron"
   | "clock";
 const paths: Record<Exclude<IconName, "glass">, React.ReactNode> = {
+  person: (
+    <>
+      <circle cx="12" cy="8" r="3.5" />
+      <path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2Z" />
+    </>
+  ),
   arrow: (
     <>
       <path d="M4 12h15m-6-6 6 6-6 6" />

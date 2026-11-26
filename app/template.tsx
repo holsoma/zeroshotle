@@ -1,3 +1,9 @@
+import { ViewTransition } from "react";
+
 export default function Template({ children }: { children: React.ReactNode }) {
-  return <div className="pageEntry">{children}</div>;
+  return (
+    <ViewTransition name="counter-page" update="none">
+      <div>{children}</div>
+    </ViewTransition>
+  );
 }

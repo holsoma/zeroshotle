@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#get-started"><img src="app/icon.svg" width="80" height="80" alt="A pixel-art shot glass filled with amber liquid"></a>
+<a href="https://zeroshot-lac.vercel.app"><img src="app/icon.svg" width="80" height="80" alt="A pixel-art shot glass filled with amber liquid"></a>
 
 # Zero-Shot
 
@@ -12,7 +12,7 @@ Guess a landmark machine learning paper from its title initials, research field 
 [![60 papers](https://img.shields.io/badge/Papers-60-eeb25e?style=flat&labelColor=282019)](#the-papers)
 [![Licence MIT](https://img.shields.io/badge/Licence-MIT-eeb25e?style=flat&labelColor=282019)](LICENSE)
 
-[Play](#get-started) · [Features](#features) · [Setup guide](docs/SETUP.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/holsoma/zeroshot/issues)
+[Play Zero-Shot](https://zeroshot-lac.vercel.app) · [Features](#features) · [Setup guide](docs/SETUP.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/holsoma/zeroshot/issues)
 
 </div>
 

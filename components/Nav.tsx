@@ -40,7 +40,7 @@ export function Nav() {
             }
             aria-expanded={configured && !user ? undefined : opened}
           >
-            <Icon name="github" size={16} />
+            <Icon name={configured ? "github" : "person"} size={16} />
             <span>
               {user?.name || (configured ? "GitHub sign-in" : "Guest mode")}
             </span>

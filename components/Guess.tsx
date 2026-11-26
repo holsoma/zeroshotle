@@ -1,6 +1,6 @@
 "use client";
 import Fuse from "fuse.js";
-import { useId, useState } from "react";
+import { useId, useLayoutEffect, useRef, useState } from "react";
 import { papers } from "@/lib/catalogue";
 import { Icon } from "./Icon";
 const index = new Fuse(papers, {
@@ -23,6 +23,50 @@ export function Guess({
   const matches = query.trim()
     ? index.search(query.trim(), { limit: 6 }).map((r) => r.item)
     : [];
+  const field = useRef<HTMLInputElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  const showing = open && Boolean(query.trim());
+  useLayoutEffect(() => {
+    if (!showing || !field.current || !list.current) return;
+    const input = field.current,
+      menu = list.current;
+    const viewport = window.visualViewport;
+    function position() {
+      const rect = input.getBoundingClientRect();
+      const top = viewport?.offsetTop ?? 0;
+      const above = rect.top - top - 8;
+      const below = top + (viewport?.height ?? innerHeight) - rect.bottom - 8;
+      const upwards = below < 260 && above > below;
+      menu.dataset.side = upwards ? "above" : "below";
+      menu.style.maxHeight =
+        Math.max(48, Math.min(290, upwards ? above : below)) + "px";
+    }
+    position();
+    window.addEventListener("resize", position);
+    window.addEventListener("scroll", position, { passive: true });
+    viewport?.addEventListener("resize", position);
+    viewport?.addEventListener("scroll", position);
+    return () => {
+      window.removeEventListener("resize", position);
+      window.removeEventListener("scroll", position);
+      viewport?.removeEventListener("resize", position);
+      viewport?.removeEventListener("scroll", position);
+    };
+  }, [showing]);
+  useLayoutEffect(() => {
+    const selected = list.current?.children[active];
+    if (showing && selected instanceof HTMLElement && list.current) {
+      const menu = list.current;
+      if (selected.offsetTop < menu.scrollTop)
+        menu.scrollTop = selected.offsetTop;
+      else if (
+        selected.offsetTop + selected.offsetHeight >
+        menu.scrollTop + menu.clientHeight
+      )
+        menu.scrollTop =
+          selected.offsetTop + selected.offsetHeight - menu.clientHeight;
+    }
+  }, [showing, active]);
   function choose(i: number) {
     const paper = matches[i];
     if (!paper) {
@@ -50,6 +94,7 @@ export function Guess({
         <div className="searchWrap">
           <Icon name="search" />
           <input
+            ref={field}
             id={id}
             role="combobox"
             aria-autocomplete="list"
@@ -61,7 +106,7 @@ export function Guess({
             autoComplete="off"
             disabled={disabled}
             value={query}
-            placeholder="Search a paper or acronym…"
+            placeholder="Title or acronym…"
             onFocus={() => setOpen(true)}
             onBlur={() => setOpen(false)}
             onChange={(e) => {
@@ -89,7 +134,7 @@ export function Guess({
               }
             }}
           />
-          <ul id={id + "-list"} role="listbox" hidden={!open || !query.trim()}>
+          <ul ref={list} id={id + "-list"} role="listbox" hidden={!showing}>
             {matches.map((p, i) => (
               <li
                 id={id + "-" + i}

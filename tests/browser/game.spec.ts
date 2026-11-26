@@ -101,3 +101,19 @@ test("round 61 has a fresh score and keeps round 1 on the shelf", async ({
   await expect(page.locator(".shelf a[href='/?round=1']")).toBeVisible();
   await expect(page.locator(".shelf a[href='/?round=61']")).toBeVisible();
 });
+
+test("the phone search places a long list inside the visible screen", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.getByRole("combobox").fill("learning");
+  const menu = page.getByRole("listbox");
+  await expect(menu).toBeVisible();
+  expect(await menu.getByRole("option").count()).toBeGreaterThan(1);
+  const rect = await menu.boundingBox();
+  expect(rect!.y).toBeGreaterThanOrEqual(0);
+  expect(rect!.y + rect!.height).toBeLessThanOrEqual(844);
+  await menu.getByRole("option").first().click();
+  await expect(page.getByRole("listbox")).toBeHidden();
+});
