@@ -63,8 +63,8 @@ function Glass({
     <g transform={`translate(${x} 131)`}>
       <motion.g
         initial={false}
-        animate={{ x: serve ? [209 - x, 209 - x, 0] : 0 }}
-        transition={{ duration: 0.86, times: [0, 0.58, 1], ease: "easeOut" }}
+        animate={{ x: serve ? [0, 209 - x, 209 - x, 0] : 0 }}
+        transition={{ duration: 0.96, times: [0, 0.19, 0.56, 1], ease: "easeOut" }}
       >
         <path fill="#211b18" d="M0 0h14v3h-1v6h-1v5H2V9H1V3H0z" />
         <path fill="#afafa0" d="M1 1h12v2h-1v6h-1v4H3V9H2V3H1z" />
@@ -279,7 +279,7 @@ export function Bar({
         {Array.from({ length: 6 }, (_, i) => (
           <Glass
             key={i}
-            x={50 + i * 40}
+            x={29 + i * 40}
             filled={i < shots}
             serve={!!pouring && i === shots - 1}
           />

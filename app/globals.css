@@ -969,10 +969,10 @@ footer a {
 }
 @media (prefers-reduced-motion: no-preference) {
   ::view-transition-new(counter-page) {
-    animation: arrive 0.28s ease-out both;
+    animation: arrive 0.18s ease-out 0.09s both;
   }
   ::view-transition-old(counter-page) {
-    animation: depart 0.18s ease-in both;
+    animation: depart 0.09s ease-in both;
   }
   @keyframes arrive {
     from {
