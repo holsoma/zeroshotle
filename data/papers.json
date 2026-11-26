@@ -1,0 +1,2779 @@
+[
+  {
+    "id": "1706.03762",
+    "slug": "transformer",
+    "title": "Attention Is All You Need",
+    "aliases": [
+      "Transformer"
+    ],
+    "initials": [
+      "A",
+      "I",
+      "A",
+      "Y",
+      "N"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Each word weighs other words in a sentence, letting the model process them in parallel.",
+    "subfield": "Machine translation",
+    "year": 2017,
+    "venue": "NeurIPS",
+    "authors": [
+      "Ashish Vaswani",
+      "Noam Shazeer",
+      "Niki Parmar",
+      "Jakob Uszkoreit",
+      "Llion Jones",
+      "Aidan N. Gomez",
+      "Lukasz Kaiser",
+      "Illia Polosukhin"
+    ],
+    "firstAuthor": "Ashish Vaswani",
+    "lastAuthor": "Illia Polosukhin",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "The dominant sequence transduction models are based on ▧▧▧ recurrent or convolutional neural networks in ▧▧▧ encoder-decoder configuration. The best performing models also…",
+    "tldr": "Earlier translation systems often read a sentence one word at a time. This design lets every position draw directly on other positions. It made large translation models faster to train.",
+    "keyTakeaways": [
+      "Several attention heads capture different relationships.",
+      "Position signals supply word order.",
+      "The decoder masks words it has yet to predict."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1706.03762",
+    "pdfUrl": "https://arxiv.org/pdf/1706.03762"
+  },
+  {
+    "id": "1512.03385",
+    "slug": "resnet",
+    "title": "Deep Residual Learning for Image Recognition",
+    "aliases": [
+      "ResNet"
+    ],
+    "initials": [
+      "D",
+      "R",
+      "L",
+      "F",
+      "I",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A shortcut carries an earlier signal past several layers so the model only learns how to change it.",
+    "subfield": "Image classification",
+    "year": 2016,
+    "venue": "CVPR",
+    "authors": [
+      "Kaiming He",
+      "Xiangyu Zhang",
+      "Shaoqing Ren",
+      "Jian Sun"
+    ],
+    "firstAuthor": "Kaiming He",
+    "lastAuthor": "Jian Sun",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "Deeper neural networks are more difficult to train. ▧▧▧ present a ▧▧▧ framework to ▧▧▧ the training of networks that are substantially…",
+    "tldr": "Adding layers can make a network harder to train. A shortcut lets a block leave its input alone when extra processing adds little. The authors trained a network with 152 layers on ImageNet.",
+    "keyTakeaways": [
+      "Addition joins the two paths.",
+      "Shortcuts can cross two or more layers.",
+      "Depth becomes practical without redesigning the training task."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1512.03385",
+    "pdfUrl": "https://arxiv.org/pdf/1512.03385"
+  },
+  {
+    "id": "1810.04805",
+    "slug": "bert",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "aliases": [
+      "BERT"
+    ],
+    "initials": [
+      "B",
+      "P",
+      "O",
+      "D",
+      "B",
+      "T",
+      "F",
+      "L",
+      "U"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "A model learns to recover missing words by reading both their left and right neighbours.",
+    "subfield": "Language understanding",
+    "year": 2019,
+    "venue": "NAACL",
+    "authors": [
+      "Jacob Devlin",
+      "Ming-Wei Chang",
+      "Kenton Lee",
+      "Kristina Toutanova"
+    ],
+    "firstAuthor": "Jacob Devlin",
+    "lastAuthor": "Kristina Toutanova",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "We introduce a new ▧▧▧ representation model called ▧▧▧ which stands for ▧▧▧ Encoder Representations ▧▧▧ Unlike recent ▧▧▧ representation models, ▧▧▧…",
+    "tldr": "A word can change meaning with the sentence around it. The authors hide tokens during training so the model must use context from both sides. The same model can then learn several language tasks from labelled examples.",
+    "keyTakeaways": [
+      "Masked-token prediction supplies the training signal.",
+      "The original model also predicts whether sentences follow each other.",
+      "Fine-tuning updates the pretrained weights."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1810.04805",
+    "pdfUrl": "https://arxiv.org/pdf/1810.04805"
+  },
+  {
+    "id": "1406.2661",
+    "slug": "gan",
+    "title": "Generative Adversarial Networks",
+    "aliases": [
+      "GAN",
+      "Generative Adversarial Nets"
+    ],
+    "initials": [
+      "G",
+      "A",
+      "N"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "Two networks learn together as one makes samples and the other tries to spot the imitations.",
+    "subfield": "Image generation",
+    "year": 2014,
+    "venue": "NeurIPS",
+    "authors": [
+      "Ian J. Goodfellow",
+      "Jean Pouget-Abadie",
+      "Mehdi Mirza",
+      "Bing Xu",
+      "David Warde-Farley",
+      "Sherjil Ozair",
+      "Aaron Courville",
+      "Yoshua Bengio"
+    ],
+    "firstAuthor": "Ian J. Goodfellow",
+    "lastAuthor": "Yoshua Bengio",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "We propose a new framework for estimating ▧▧▧ via an ▧▧▧ process, in which ▧▧▧ simultaneously train two models: a ▧▧▧ model…",
+    "tldr": "Training a generator needs a way to judge its output. A second network learns that judgement from real and generated examples. Its mistakes give the generator a direction for improvement.",
+    "keyTakeaways": [
+      "Noise provides the starting input.",
+      "The discriminator sees both kinds of sample.",
+      "Neither player needs a labelled target image for each noise vector."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1406.2661",
+    "pdfUrl": "https://arxiv.org/pdf/1406.2661"
+  },
+  {
+    "id": "2006.11239",
+    "slug": "ddpm",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "aliases": [
+      "DDPM"
+    ],
+    "initials": [
+      "D",
+      "D",
+      "P",
+      "M"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "A model learns to undo many small additions of noise until a clear image emerges.",
+    "subfield": "Image synthesis",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "authors": [
+      "Jonathan Ho",
+      "Ajay Jain",
+      "Pieter Abbeel"
+    ],
+    "firstAuthor": "Jonathan Ho",
+    "lastAuthor": "Pieter Abbeel",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We present high quality image synthesis results using ▧▧▧ a class of latent ▧▧▧ inspired by considerations from nonequilibrium thermodynamics…",
+    "tldr": "It is easy to corrupt a photograph in small steps. The authors train a model to estimate the noise added at a particular step. Running the learned steps backwards generates images from noise.",
+    "keyTakeaways": [
+      "Training samples a noise level.",
+      "Sampling starts with Gaussian noise.",
+      "The generation procedure repeatedly applies one learned network."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2006.11239",
+    "pdfUrl": "https://arxiv.org/pdf/2006.11239"
+  },
+  {
+    "id": "2106.09685",
+    "slug": "lora",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "aliases": [
+      "LoRA"
+    ],
+    "initials": [
+      "L",
+      "L",
+      "A",
+      "O",
+      "L",
+      "L",
+      "M"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "Small trainable matrices change a large model’s behaviour while its original weights stay fixed.",
+    "subfield": "Parameter-efficient fine-tuning",
+    "year": 2022,
+    "venue": "ICLR",
+    "authors": [
+      "Edward J. Hu",
+      "Yelong Shen",
+      "Phillip Wallis",
+      "Zeyuan Allen-Zhu",
+      "Yuanzhi Li",
+      "Shean Wang",
+      "Lu Wang",
+      "Weizhu Chen"
+    ],
+    "firstAuthor": "Edward J. Hu",
+    "lastAuthor": "Weizhu Chen",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "An important paradigm of natural ▧▧▧ processing consists ▧▧▧ large-scale pre-training on general domain data ▧▧▧ to particular tasks or domains. As…",
+    "tldr": "Updating every weight for every task costs memory and storage. The paper expresses each update as a product of two narrow matrices. Different tasks can then share the same underlying model.",
+    "keyTakeaways": [
+      "The rank sets the update size.",
+      "Only the added weights need task-specific training.",
+      "The update can be merged into the original weights for inference."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2106.09685",
+    "pdfUrl": "https://arxiv.org/pdf/2106.09685"
+  },
+  {
+    "id": "2103.00020",
+    "slug": "clip",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "aliases": [
+      "CLIP"
+    ],
+    "initials": [
+      "L",
+      "T",
+      "V",
+      "M",
+      "F",
+      "N",
+      "L",
+      "S"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Matching pictures with their captions teaches a model to recognise categories described in words.",
+    "subfield": "Image and text retrieval",
+    "year": 2021,
+    "venue": "ICML",
+    "authors": [
+      "Alec Radford",
+      "Jong Wook Kim",
+      "Chris Hallacy",
+      "Aditya Ramesh",
+      "Gabriel Goh",
+      "Sandhini Agarwal",
+      "Girish Sastry",
+      "Amanda Askell",
+      "Pamela Mishkin",
+      "Jack Clark",
+      "Gretchen Krueger",
+      "Ilya Sutskever"
+    ],
+    "firstAuthor": "Alec Radford",
+    "lastAuthor": "Ilya Sutskever",
+    "citationsLabel": "50,000+ citations",
+    "redactedAbstract": "State-of-the-art computer vision systems are trained to predict ▧▧▧ fixed set of predetermined object categories. ▧▧▧ restricted form of ▧▧▧ limits their generality…",
+    "tldr": "Images on the web often come with text. The authors train image and text encoders to match the correct pairs. A written label can then act as a classifier for a new category.",
+    "keyTakeaways": [
+      "Pair matching supplies supervision.",
+      "Prompts describe candidate labels.",
+      "Similarity scores rank images against text."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2103.00020",
+    "pdfUrl": "https://arxiv.org/pdf/2103.00020"
+  },
+  {
+    "id": "1412.6980",
+    "slug": "adam",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "aliases": [
+      "Adam"
+    ],
+    "initials": [
+      "A",
+      "A",
+      "M",
+      "F",
+      "S",
+      "O"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "Each weight gets its own step size from running estimates of the direction and size of past gradients.",
+    "subfield": "Gradient-based training",
+    "year": 2015,
+    "venue": "ICLR",
+    "authors": [
+      "Diederik P. Kingma",
+      "Jimmy Ba"
+    ],
+    "firstAuthor": "Diederik P. Kingma",
+    "lastAuthor": "Jimmy Ba",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "We introduce ▧▧▧ an algorithm for first-order gradient-based ▧▧▧ of ▧▧▧ objective functions, based on ▧▧▧ estimates of lower-order moments. The ▧▧▧ is…",
+    "tldr": "A single learning rate can move some weights too far and others too little. The optimiser tracks both gradients and squared gradients. It corrects early estimates that start at zero.",
+    "keyTakeaways": [
+      "Two moving averages serve different purposes.",
+      "Bias correction matters at the first steps.",
+      "The update scales each parameter separately."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1412.6980",
+    "pdfUrl": "https://arxiv.org/pdf/1412.6980"
+  },
+  {
+    "id": "1207.0580",
+    "slug": "dropout",
+    "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+    "aliases": [
+      "Dropout"
+    ],
+    "initials": [
+      "I",
+      "N",
+      "N",
+      "B",
+      "P",
+      "C",
+      "O",
+      "F",
+      "D"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "Randomly hiding units during training makes it harder for features to rely on the same neighbours.",
+    "subfield": "Regularisation",
+    "year": 2012,
+    "venue": "arXiv",
+    "authors": [
+      "Geoffrey E. Hinton",
+      "Nitish Srivastava",
+      "Alex Krizhevsky",
+      "Ilya Sutskever",
+      "Ruslan R. Salakhutdinov"
+    ],
+    "firstAuthor": "Geoffrey E. Hinton",
+    "lastAuthor": "Ruslan R. Salakhutdinov",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "When a large feedforward ▧▧▧ network is trained ▧▧▧ a small training set, it typically ▧▧▧ poorly on held-out test data. This \"overfitting\"…",
+    "tldr": "A network can memorise fragile combinations of features. The authors make a different subset of units available on each training case. This encourages features to work in many combinations.",
+    "keyTakeaways": [
+      "A binary mask changes the active network.",
+      "The hidden units share weights across masks.",
+      "Prediction combines the effect of many training configurations."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1207.0580",
+    "pdfUrl": "https://arxiv.org/pdf/1207.0580"
+  },
+  {
+    "id": "1505.04597",
+    "slug": "u-net",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "aliases": [
+      "U-Net",
+      "UNet"
+    ],
+    "initials": [
+      "U",
+      "C",
+      "N",
+      "F",
+      "B",
+      "I",
+      "S"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A narrowing path collects context and a widening path borrows fine detail to label each pixel.",
+    "subfield": "Biomedical image segmentation",
+    "year": 2015,
+    "venue": "MICCAI",
+    "authors": [
+      "Olaf Ronneberger",
+      "Philipp Fischer",
+      "Thomas Brox"
+    ],
+    "firstAuthor": "Olaf Ronneberger",
+    "lastAuthor": "Thomas Brox",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "There is large consent that successful training of ▧▧▧ requires many thousand annotated training ▧▧▧ In this paper, we present a network…",
+    "tldr": "Finding cell boundaries requires both local edges and wider context. The network combines a coarse representation with features saved at finer scales. Data augmentation helps it learn from few annotated images.",
+    "keyTakeaways": [
+      "Skip connections join matching scales.",
+      "The prediction assigns a class to each pixel.",
+      "Elastic image distortions expand the training set."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1505.04597",
+    "pdfUrl": "https://arxiv.org/pdf/1505.04597"
+  },
+  {
+    "id": "1506.02640",
+    "slug": "yolo",
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "aliases": [
+      "YOLO"
+    ],
+    "initials": [
+      "Y",
+      "O",
+      "L",
+      "O",
+      "U",
+      "R",
+      "O",
+      "D"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A single pass through an image predicts both the objects and their bounding boxes.",
+    "subfield": "Object detection",
+    "year": 2016,
+    "venue": "CVPR",
+    "authors": [
+      "Joseph Redmon",
+      "Santosh Divvala",
+      "Ross Girshick",
+      "Ali Farhadi"
+    ],
+    "firstAuthor": "Joseph Redmon",
+    "lastAuthor": "Ali Farhadi",
+    "citationsLabel": "50,000+ citations",
+    "redactedAbstract": "We present ▧▧▧ a new approach to ▧▧▧ Prior work on ▧▧▧ repurposes ▧▧▧ to perform ▧▧▧ Instead, we frame ▧▧▧…",
+    "tldr": "Detection systems often inspected candidate regions separately. This model divides the image into a grid and predicts boxes and classes together. One network can therefore run at video speeds.",
+    "keyTakeaways": [
+      "Cells predict bounding boxes.",
+      "Confidence combines object presence with box quality.",
+      "The whole image supplies context for each prediction."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1506.02640",
+    "pdfUrl": "https://arxiv.org/pdf/1506.02640"
+  },
+  {
+    "id": "1301.3781",
+    "slug": "word2vec",
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "aliases": [
+      "Word2Vec",
+      "CBOW",
+      "Skip-gram"
+    ],
+    "initials": [
+      "E",
+      "E",
+      "O",
+      "W",
+      "R",
+      "I",
+      "V",
+      "S"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Predicting nearby words turns a vocabulary into points whose relative positions encode meaning.",
+    "subfield": "Word embeddings",
+    "year": 2013,
+    "venue": "ICLR Workshop",
+    "authors": [
+      "Tomas Mikolov",
+      "Kai Chen",
+      "Greg Corrado",
+      "Jeffrey Dean"
+    ],
+    "firstAuthor": "Tomas Mikolov",
+    "lastAuthor": "Jeffrey Dean",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We propose two novel model architectures for computing ▧▧▧ of words from very ▧▧▧ data sets. The quality of these ▧▧▧…",
+    "tldr": "Large text collections contain repeated patterns of word use. Two shallow models learn vectors by predicting a word or its neighbours. Their vector differences can capture recurring relationships.",
+    "keyTakeaways": [
+      "CBOW predicts a word from its context.",
+      "Skip-gram reverses the prediction direction.",
+      "Training can use very large text collections."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1301.3781",
+    "pdfUrl": "https://arxiv.org/pdf/1301.3781"
+  },
+  {
+    "id": "2010.11929",
+    "slug": "vit",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "aliases": [
+      "ViT",
+      "Vision Transformer"
+    ],
+    "initials": [
+      "A",
+      "I",
+      "I",
+      "W",
+      "1",
+      "W",
+      "T",
+      "F",
+      "I",
+      "R",
+      "A",
+      "S"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "An image becomes a sequence of small patches that a language-style encoder can process.",
+    "subfield": "Image classification",
+    "year": 2021,
+    "venue": "ICLR",
+    "authors": [
+      "Alexey Dosovitskiy",
+      "Lucas Beyer",
+      "Alexander Kolesnikov",
+      "Dirk Weissenborn",
+      "Xiaohua Zhai",
+      "Thomas Unterthiner",
+      "Mostafa Dehghani",
+      "Matthias Minderer",
+      "Georg Heigold",
+      "Sylvain Gelly",
+      "Jakob Uszkoreit",
+      "Neil Houlsby"
+    ],
+    "firstAuthor": "Alexey Dosovitskiy",
+    "lastAuthor": "Neil Houlsby",
+    "citationsLabel": "50,000+ citations",
+    "redactedAbstract": "While the ▧▧▧ architecture has become the de-facto ▧▧▧ for natural language processing tasks, its ▧▧▧ to computer ▧▧▧ remain limited. In ▧▧▧…",
+    "tldr": "Image classifiers usually build features with convolutions. This model represents each patch as a token and learns how patches relate. Large pretraining sets make the approach competitive.",
+    "keyTakeaways": [
+      "Patches are projected to vectors.",
+      "Position embeddings record the layout.",
+      "A class token supplies the image representation."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2010.11929",
+    "pdfUrl": "https://arxiv.org/pdf/2010.11929"
+  },
+  {
+    "id": "2203.02155",
+    "slug": "instructgpt",
+    "title": "Training language models to follow instructions with human feedback",
+    "aliases": [
+      "InstructGPT"
+    ],
+    "initials": [
+      "T",
+      "L",
+      "M",
+      "T",
+      "F",
+      "I",
+      "W",
+      "H",
+      "F"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "People rank candidate replies so a language model can learn which answers better follow instructions.",
+    "subfield": "Learning from human feedback",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "authors": [
+      "Long Ouyang",
+      "Jeff Wu",
+      "Xu Jiang",
+      "Diogo Almeida",
+      "Carroll L. Wainwright",
+      "Pamela Mishkin",
+      "Chong Zhang",
+      "Sandhini Agarwal",
+      "Katarina Slama",
+      "Alex Ray",
+      "John Schulman",
+      "Jacob Hilton",
+      "Fraser Kelton",
+      "Luke Miller",
+      "Maddie Simens",
+      "Amanda Askell",
+      "Peter Welinder",
+      "Paul Christiano",
+      "Jan Leike",
+      "Ryan Lowe"
+    ],
+    "firstAuthor": "Long Ouyang",
+    "lastAuthor": "Ryan Lowe",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Making ▧▧▧ bigger does not inherently make ▧▧▧ better at following a user's intent. ▧▧▧ example, large ▧▧▧ can generate outputs…",
+    "tldr": "Predicting the next word does not guarantee a useful reply. Annotators supply demonstrations and rank different outputs. The researchers use those rankings to guide further training.",
+    "keyTakeaways": [
+      "Demonstrations initialise the instruction policy.",
+      "Rankings train a reward model.",
+      "Human evaluation measures preference for replies."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2203.02155",
+    "pdfUrl": "https://arxiv.org/pdf/2203.02155"
+  },
+  {
+    "id": "2205.14135",
+    "slug": "flashattention",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "aliases": [
+      "FlashAttention"
+    ],
+    "initials": [
+      "F",
+      "F",
+      "A",
+      "M",
+      "E",
+      "A",
+      "W",
+      "I"
+    ],
+    "domain": "Machine learning systems",
+    "coreConcept": "Reordering calculations into small tiles cuts trips to slow memory while preserving the exact result.",
+    "subfield": "GPU memory traffic",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "authors": [
+      "Tri Dao",
+      "Daniel Y. Fu",
+      "Stefano Ermon",
+      "Atri Rudra",
+      "Christopher Ré"
+    ],
+    "firstAuthor": "Tri Dao",
+    "lastAuthor": "Christopher Ré",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "Transformers are slow and memory-hungry on long sequences, ▧▧▧ the time and memory complexity of ▧▧▧ are quadratic in sequence length. Approximate ▧▧▧…",
+    "tldr": "An attention matrix can be expensive to move through GPU memory. The algorithm processes it in blocks and updates the normalisation as it goes. Faster execution comes from moving less data.",
+    "keyTakeaways": [
+      "Tiles fit fast on-chip memory.",
+      "The full score matrix need not be stored.",
+      "Recomputation reduces backward-pass storage."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2205.14135",
+    "pdfUrl": "https://arxiv.org/pdf/2205.14135"
+  },
+  {
+    "id": "2305.18290",
+    "slug": "dpo",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "aliases": [
+      "DPO"
+    ],
+    "initials": [
+      "D",
+      "P",
+      "O",
+      "Y",
+      "L",
+      "M",
+      "I",
+      "S",
+      "A",
+      "R",
+      "M"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "A language model can learn directly from pairs of preferred and rejected replies.",
+    "subfield": "Preference learning",
+    "year": 2023,
+    "venue": "NeurIPS",
+    "authors": [
+      "Rafael Rafailov",
+      "Archit Sharma",
+      "Eric Mitchell",
+      "Stefano Ermon",
+      "Christopher D. Manning",
+      "Chelsea Finn"
+    ],
+    "firstAuthor": "Rafael Rafailov",
+    "lastAuthor": "Chelsea Finn",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "While large-scale unsupervised ▧▧▧ models (LMs) learn broad ▧▧▧ knowledge and some reasoning skills, achieving ▧▧▧ control of their behavior is difficult due…",
+    "tldr": "Preference training often fits a separate reward model first. This paper derives a loss that compares the policy with a reference on paired answers. The resulting training loop resembles ordinary supervised learning.",
+    "keyTakeaways": [
+      "Training examples contain paired responses.",
+      "The reference policy anchors the comparison.",
+      "A temperature parameter controls the preference trade-off."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2305.18290",
+    "pdfUrl": "https://arxiv.org/pdf/2305.18290"
+  },
+  {
+    "id": "2003.08934",
+    "slug": "nerf",
+    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "aliases": [
+      "NeRF"
+    ],
+    "initials": [
+      "N",
+      "R",
+      "S",
+      "A",
+      "N",
+      "R",
+      "F",
+      "F",
+      "V",
+      "S"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A network maps a point and viewing direction to light and density so it can render an unseen view.",
+    "subfield": "Novel view synthesis",
+    "year": 2020,
+    "venue": "ECCV",
+    "authors": [
+      "Ben Mildenhall",
+      "Pratul P. Srinivasan",
+      "Matthew Tancik",
+      "Jonathan T. Barron",
+      "Ravi Ramamoorthi",
+      "Ren Ng"
+    ],
+    "firstAuthor": "Ben Mildenhall",
+    "lastAuthor": "Ren Ng",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "We present a method that achieves state-of-the-art results ▧▧▧ synthesizing novel views of complex ▧▧▧ optimizing an underlying continuous volumetric scene function…",
+    "tldr": "Photographs only capture a scene from certain positions. The authors fit a continuous representation to those photographs. Sampling it along camera rays creates views from new positions.",
+    "keyTakeaways": [
+      "Inputs include position and direction.",
+      "Volume rendering combines samples along a ray.",
+      "Positional encoding helps recover fine details."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2003.08934",
+    "pdfUrl": "https://arxiv.org/pdf/2003.08934"
+  },
+  {
+    "id": "2308.04079",
+    "slug": "3dgs",
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "aliases": [
+      "3DGS",
+      "Gaussian Splatting"
+    ],
+    "initials": [
+      "3",
+      "G",
+      "S",
+      "F",
+      "R",
+      "R",
+      "F",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A scene becomes a collection of coloured ellipsoids that can be drawn quickly from new viewpoints.",
+    "subfield": "Real-time view synthesis",
+    "year": 2023,
+    "venue": "ACM TOG",
+    "authors": [
+      "Bernhard Kerbl",
+      "Georgios Kopanas",
+      "Thomas Leimkühler",
+      "George Drettakis"
+    ],
+    "firstAuthor": "Bernhard Kerbl",
+    "lastAuthor": "George Drettakis",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ methods have recently revolutionized novel-view synthesis ▧▧▧ scenes captured with multiple photos or ▧▧▧ However, achieving high visual quality still requires…",
+    "tldr": "A scene representation must balance detail with rendering speed. The authors optimise the positions, shapes and colours of many small primitives. A rasteriser draws them fast enough for interactive viewing.",
+    "keyTakeaways": [
+      "Each primitive has position and opacity.",
+      "Training can split or remove primitives.",
+      "Depth ordering matters when colours blend."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2308.04079",
+    "pdfUrl": "https://arxiv.org/pdf/2308.04079"
+  },
+  {
+    "id": "2304.02643",
+    "slug": "sam",
+    "title": "Segment Anything",
+    "aliases": [
+      "SAM",
+      "Segment Anything Model"
+    ],
+    "initials": [
+      "S",
+      "A"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A click, a box or a rough mask tells a general image model which region to outline.",
+    "subfield": "Promptable image segmentation",
+    "year": 2023,
+    "venue": "ICCV",
+    "authors": [
+      "Alexander Kirillov",
+      "Eric Mintun",
+      "Nikhila Ravi",
+      "Hanzi Mao",
+      "Chloe Rolland",
+      "Laura Gustafson",
+      "Tete Xiao",
+      "Spencer Whitehead",
+      "Alexander C. Berg",
+      "Wan-Yen Lo",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "firstAuthor": "Alexander Kirillov",
+    "lastAuthor": "Ross Girshick",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We introduce the ▧▧▧ (SA) project: a ▧▧▧ task, ▧▧▧ and dataset for image ▧▧▧ Using our efficient ▧▧▧ in a data…",
+    "tldr": "Pixel-level labels are costly to produce. The project builds a model and a large dataset around interactive prompts. The same image encoding can serve many different prompts.",
+    "keyTakeaways": [
+      "A prompt encoder handles points and boxes.",
+      "An image embedding can be reused.",
+      "Several candidate masks can resolve ambiguity."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2304.02643",
+    "pdfUrl": "https://arxiv.org/pdf/2304.02643"
+  },
+  {
+    "id": "2501.12948",
+    "slug": "deepseek-r1",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "aliases": [
+      "DeepSeek-R1",
+      "R1"
+    ],
+    "initials": [
+      "D",
+      "I",
+      "R",
+      "C",
+      "I",
+      "L",
+      "V",
+      "R",
+      "L"
+    ],
+    "domain": "Reinforcement learning",
+    "coreConcept": "Rewards for checkable answers encourage a language model to spend more tokens working through problems.",
+    "subfield": "Language model reasoning",
+    "year": 2025,
+    "venue": "Nature",
+    "authors": [
+      "DeepSeek-AI",
+      "Daya Guo",
+      "Dejian Yang",
+      "Haowei Zhang",
+      "Junxiao Song",
+      "Peiyi Wang",
+      "Qihao Zhu",
+      "Runxin Xu",
+      "Ruoyu Zhang",
+      "Shirong Ma",
+      "Xiao Bi",
+      "Xiaokang Zhang",
+      "Xingkai Yu",
+      "Yu Wu",
+      "Z. F. Wu",
+      "Zhibin Gou",
+      "Zhihong Shao",
+      "Zhuoshu Li",
+      "Ziyi Gao",
+      "Aixin Liu",
+      "Bing Xue",
+      "Bingxuan Wang",
+      "Bochao Wu",
+      "Bei Feng",
+      "Chengda Lu",
+      "Chenggang Zhao",
+      "Chengqi Deng",
+      "Chenyu Zhang",
+      "Chong Ruan",
+      "Damai Dai",
+      "Deli Chen",
+      "Dongjie Ji",
+      "Erhang Li",
+      "Fangyun Lin",
+      "Fucong Dai",
+      "Fuli Luo",
+      "Guangbo Hao",
+      "Guanting Chen",
+      "Guowei Li",
+      "H. Zhang",
+      "Han Bao",
+      "Hanwei Xu",
+      "Haocheng Wang",
+      "Honghui Ding",
+      "Huajian Xin",
+      "Huazuo Gao",
+      "Hui Qu",
+      "Hui Li",
+      "Jianzhong Guo",
+      "Jiashi Li",
+      "Jiawei Wang",
+      "Jingchang Chen",
+      "Jingyang Yuan",
+      "Junjie Qiu",
+      "Junlong Li",
+      "J. L. Cai",
+      "Jiaqi Ni",
+      "Jian Liang",
+      "Jin Chen",
+      "Kai Dong",
+      "Kai Hu",
+      "Kaige Gao",
+      "Kang Guan",
+      "Kexin Huang",
+      "Kuai Yu",
+      "Lean Wang",
+      "Lecong Zhang",
+      "Liang Zhao",
+      "Litong Wang",
+      "Liyue Zhang",
+      "Lei Xu",
+      "Leyi Xia",
+      "Mingchuan Zhang",
+      "Minghua Zhang",
+      "Minghui Tang",
+      "Meng Li",
+      "Miaojun Wang",
+      "Mingming Li",
+      "Ning Tian",
+      "Panpan Huang",
+      "Peng Zhang",
+      "Qiancheng Wang",
+      "Qinyu Chen",
+      "Qiushi Du",
+      "Ruiqi Ge",
+      "Ruisong Zhang",
+      "Ruizhe Pan",
+      "Runji Wang",
+      "R. J. Chen",
+      "R. L. Jin",
+      "Ruyi Chen",
+      "Shanghao Lu",
+      "Shangyan Zhou",
+      "Shanhuang Chen",
+      "Shengfeng Ye",
+      "Shiyu Wang",
+      "Shuiping Yu",
+      "Shunfeng Zhou",
+      "Shuting Pan",
+      "S. S. Li",
+      "Shuang Zhou",
+      "Shaoqing Wu",
+      "Shengfeng Ye",
+      "Tao Yun",
+      "Tian Pei",
+      "Tianyu Sun",
+      "T. Wang",
+      "Wangding Zeng",
+      "Wanjia Zhao",
+      "Wen Liu",
+      "Wenfeng Liang",
+      "Wenjun Gao",
+      "Wenqin Yu",
+      "Wentao Zhang",
+      "W. L. Xiao",
+      "Wei An",
+      "Xiaodong Liu",
+      "Xiaohan Wang",
+      "Xiaokang Chen",
+      "Xiaotao Nie",
+      "Xin Cheng",
+      "Xin Liu",
+      "Xin Xie",
+      "Xingchao Liu",
+      "Xinyu Yang",
+      "Xinyuan Li",
+      "Xuecheng Su",
+      "Xuheng Lin",
+      "X. Q. Li",
+      "Xiangyue Jin",
+      "Xiaojin Shen",
+      "Xiaosha Chen",
+      "Xiaowen Sun",
+      "Xiaoxiang Wang",
+      "Xinnan Song",
+      "Xinyi Zhou",
+      "Xianzu Wang",
+      "Xinxia Shan",
+      "Y. K. Li",
+      "Y. Q. Wang",
+      "Y. X. Wei",
+      "Yang Zhang",
+      "Yanhong Xu",
+      "Yao Li",
+      "Yao Zhao",
+      "Yaofeng Sun",
+      "Yaohui Wang",
+      "Yi Yu",
+      "Yichao Zhang",
+      "Yifan Shi",
+      "Yiliang Xiong",
+      "Ying He",
+      "Yishi Piao",
+      "Yisong Wang",
+      "Yixuan Tan",
+      "Yiyang Ma",
+      "Yiyuan Liu",
+      "Yongqiang Guo",
+      "Yuan Ou",
+      "Yuduan Wang",
+      "Yue Gong",
+      "Yuheng Zou",
+      "Yujia He",
+      "Yunfan Xiong",
+      "Yuxiang Luo",
+      "Yuxiang You",
+      "Yuxuan Liu",
+      "Yuyang Zhou",
+      "Y. X. Zhu",
+      "Yanhong Xu",
+      "Yanping Huang",
+      "Yaohui Li",
+      "Yi Zheng",
+      "Yuchen Zhu",
+      "Yunxian Ma",
+      "Ying Tang",
+      "Yukun Zha",
+      "Yuting Yan",
+      "Z. Z. Ren",
+      "Zehui Ren",
+      "Zhangli Sha",
+      "Zhe Fu",
+      "Zhean Xu",
+      "Zhenda Xie",
+      "Zhengyan Zhang",
+      "Zhewen Hao",
+      "Zhicheng Ma",
+      "Zhigang Yan",
+      "Zhiyu Wu",
+      "Zihui Gu",
+      "Zijia Zhu",
+      "Zijun Liu",
+      "Zilin Li",
+      "Ziwei Xie",
+      "Ziyang Song",
+      "Zizheng Pan",
+      "Zhen Huang",
+      "Zhipeng Xu",
+      "Zhongyu Zhang",
+      "Zhen Zhang"
+    ],
+    "firstAuthor": "DeepSeek-AI",
+    "lastAuthor": "Zhen Zhang",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "General ▧▧▧ represents a long-standing and formidable challenge ▧▧▧ artificial intelligence. Recent breakthroughs, exemplified by ▧▧▧ language models ▧▧▧ and chain-of-thought prompting, have…",
+    "tldr": "Some maths and programming answers can be verified automatically. The researchers use those signals to train longer reasoning behaviour. They also transfer reasoning examples to smaller models.",
+    "keyTakeaways": [
+      "R1-Zero explores training without initial supervised fine-tuning.",
+      "R1 adds cold-start examples.",
+      "Distillation produces smaller reasoning models."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2501.12948",
+    "pdfUrl": "https://arxiv.org/pdf/2501.12948"
+  },
+  {
+    "id": "1312.6114",
+    "slug": "vae",
+    "title": "Auto-Encoding Variational Bayes",
+    "aliases": [
+      "VAE",
+      "Variational Autoencoder"
+    ],
+    "initials": [
+      "A",
+      "V",
+      "B"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "A model learns a distribution of hidden codes and can draw a new code to generate a sample.",
+    "subfield": "Latent-variable models",
+    "year": 2014,
+    "venue": "ICLR",
+    "authors": [
+      "Diederik P Kingma",
+      "Max Welling"
+    ],
+    "firstAuthor": "Diederik P Kingma",
+    "lastAuthor": "Max Welling",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "How can we perform efficient inference and learning ▧▧▧ directed probabilistic models, in the presence ▧▧▧ continuous latent variables with intractable posterior distributions…",
+    "tldr": "A single hidden code cannot express uncertainty about an input. An encoder instead predicts a distribution and a decoder learns to reconstruct from it. A change of variables makes sampling compatible with gradient training.",
+    "keyTakeaways": [
+      "The encoder predicts distribution parameters.",
+      "A prior constrains the latent space.",
+      "The objective balances reconstruction and divergence."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1312.6114",
+    "pdfUrl": "https://arxiv.org/pdf/1312.6114"
+  },
+  {
+    "id": "1409.1556",
+    "slug": "vgg",
+    "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+    "aliases": [
+      "VGG",
+      "VGGNet"
+    ],
+    "initials": [
+      "V",
+      "D",
+      "C",
+      "N",
+      "F",
+      "L",
+      "I",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Stacks of small filters build a deep image classifier with a deliberately uniform design.",
+    "subfield": "Image classification",
+    "year": 2015,
+    "venue": "ICLR",
+    "authors": [
+      "Karen Simonyan",
+      "Andrew Zisserman"
+    ],
+    "firstAuthor": "Karen Simonyan",
+    "lastAuthor": "Andrew Zisserman",
+    "citationsLabel": "100,000+ citations",
+    "redactedAbstract": "In this work we investigate the effect of ▧▧▧ network depth on its accuracy ▧▧▧ the ▧▧▧ setting. Our main…",
+    "tldr": "The authors studied how depth changes recognition accuracy. They stacked small convolutions while keeping most architectural choices fixed. Their trained features also transferred to other datasets.",
+    "keyTakeaways": [
+      "Most convolutions use three-by-three filters.",
+      "Pooling reduces spatial resolution.",
+      "The study compares several network depths."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1409.1556",
+    "pdfUrl": "https://arxiv.org/pdf/1409.1556"
+  },
+  {
+    "id": "1409.0473",
+    "slug": "bahdanau-attention",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "aliases": [
+      "Bahdanau Attention",
+      "Additive Attention"
+    ],
+    "initials": [
+      "N",
+      "M",
+      "T",
+      "B",
+      "J",
+      "L",
+      "T",
+      "A",
+      "A",
+      "T"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "A translator learns which source words to consult separately for each output word.",
+    "subfield": "Machine translation alignment",
+    "year": 2015,
+    "venue": "ICLR",
+    "authors": [
+      "Dzmitry Bahdanau",
+      "Kyunghyun Cho",
+      "Yoshua Bengio"
+    ],
+    "firstAuthor": "Dzmitry Bahdanau",
+    "lastAuthor": "Yoshua Bengio",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ is a recently proposed approach ▧▧▧ Unlike the traditional statistical ▧▧▧ the ▧▧▧ aims at…",
+    "tldr": "Encoding a long sentence into one vector can lose detail. The decoder instead forms a fresh weighted combination of source states at each step. The weights expose a soft alignment between languages.",
+    "keyTakeaways": [
+      "Source states remain available during decoding.",
+      "Alignment weights are learned jointly.",
+      "Longer sentences particularly benefit from changing context."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1409.0473",
+    "pdfUrl": "https://arxiv.org/pdf/1409.0473"
+  },
+  {
+    "id": "1409.3215",
+    "slug": "seq2seq",
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "aliases": [
+      "Seq2Seq",
+      "Sequence to Sequence"
+    ],
+    "initials": [
+      "S",
+      "T",
+      "S",
+      "L",
+      "W",
+      "N",
+      "N"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "One recurrent network reads an entire sentence and another writes its translation from a single vector.",
+    "subfield": "Machine translation",
+    "year": 2014,
+    "venue": "NeurIPS",
+    "authors": [
+      "Ilya Sutskever",
+      "Oriol Vinyals",
+      "Quoc V. Le"
+    ],
+    "firstAuthor": "Ilya Sutskever",
+    "lastAuthor": "Quoc V. Le",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Deep ▧▧▧ (DNNs) are powerful models that ▧▧▧ achieved excellent performance on difficult ▧▧▧ Although DNNs work well whenever large labeled…",
+    "tldr": "Inputs and outputs can have different lengths. Two stacked recurrent networks turn one sequence into another through a fixed representation. Reversing source word order made optimisation easier in their experiments.",
+    "keyTakeaways": [
+      "The encoder reads the source sentence.",
+      "The decoder predicts output tokens in order.",
+      "The model trains on paired sentences."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1409.3215",
+    "pdfUrl": "https://arxiv.org/pdf/1409.3215"
+  },
+  {
+    "id": "1502.03167",
+    "slug": "batchnorm",
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "aliases": [
+      "BatchNorm",
+      "Batch Normalization"
+    ],
+    "initials": [
+      "B",
+      "N",
+      "A",
+      "D",
+      "N",
+      "T",
+      "B",
+      "R",
+      "I",
+      "C",
+      "S"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "Mini-batch statistics rescale intermediate activations while a network learns.",
+    "subfield": "Activation scaling",
+    "year": 2015,
+    "venue": "ICML",
+    "authors": [
+      "Sergey Ioffe",
+      "Christian Szegedy"
+    ],
+    "firstAuthor": "Sergey Ioffe",
+    "lastAuthor": "Christian Szegedy",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ Neural Networks is complicated by the ▧▧▧ that the distribution of each layer's ▧▧▧ changes during ▧▧▧ as the parameters of…",
+    "tldr": "Intermediate values can vary considerably during training. This method centres and scales them using each mini-batch. Learned scale and shift parameters preserve flexibility.",
+    "keyTakeaways": [
+      "Training uses batch statistics.",
+      "Inference can use stored population estimates.",
+      "The authors found higher learning rates practical."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1502.03167",
+    "pdfUrl": "https://arxiv.org/pdf/1502.03167"
+  },
+  {
+    "id": "1506.01497",
+    "slug": "faster-r-cnn",
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "aliases": [
+      "Faster R-CNN",
+      "Faster RCNN"
+    ],
+    "initials": [
+      "F",
+      "R",
+      "T",
+      "R",
+      "O",
+      "D",
+      "W",
+      "R",
+      "P",
+      "N"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "The network that suggests object locations shares image features with the network that identifies them.",
+    "subfield": "Region proposals",
+    "year": 2015,
+    "venue": "NeurIPS",
+    "authors": [
+      "Shaoqing Ren",
+      "Kaiming He",
+      "Ross Girshick",
+      "Jian Sun"
+    ],
+    "firstAuthor": "Shaoqing Ren",
+    "lastAuthor": "Jian Sun",
+    "citationsLabel": "50,000+ citations",
+    "redactedAbstract": "State-of-the-art ▧▧▧ depend on ▧▧▧ to hypothesize ▧▧▧ locations. Advances like ▧▧▧ and Fast ▧▧▧ have reduced the running…",
+    "tldr": "External proposal algorithms were a bottleneck for object detectors. A small network predicts candidate regions from shared feature maps. The detector uses the same maps to recognise each candidate.",
+    "keyTakeaways": [
+      "Anchors offer several box shapes.",
+      "Objectness scores rank candidates.",
+      "Feature sharing reduces repeated computation."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1506.01497",
+    "pdfUrl": "https://arxiv.org/pdf/1506.01497"
+  },
+  {
+    "id": "1509.06461",
+    "slug": "double-dqn",
+    "title": "Deep Reinforcement Learning with Double Q-learning",
+    "aliases": [
+      "Double DQN",
+      "DDQN"
+    ],
+    "initials": [
+      "D",
+      "R",
+      "L",
+      "W",
+      "D",
+      "Q"
+    ],
+    "domain": "Reinforcement learning",
+    "coreConcept": "One value estimate selects the next action and another evaluates it to reduce overoptimistic predictions.",
+    "subfield": "Value estimation",
+    "year": 2016,
+    "venue": "AAAI",
+    "authors": [
+      "Hado van Hasselt",
+      "Arthur Guez",
+      "David Silver"
+    ],
+    "firstAuthor": "Hado van Hasselt",
+    "lastAuthor": "David Silver",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "The popular ▧▧▧ algorithm is known to overestimate ▧▧▧ values under certain conditions. It was ▧▧▧ previously known whether, in practice, such overestimations…",
+    "tldr": "Taking a maximum over noisy estimates can inflate action values. The paper separates action selection from evaluation during target construction. Atari experiments show that the correction can improve performance.",
+    "keyTakeaways": [
+      "The online network selects an action.",
+      "A target network evaluates that choice.",
+      "Overestimation can occur even with deterministic rewards."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1509.06461",
+    "pdfUrl": "https://arxiv.org/pdf/1509.06461"
+  },
+  {
+    "id": "1511.06434",
+    "slug": "dcgan",
+    "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+    "aliases": [
+      "DCGAN"
+    ],
+    "initials": [
+      "U",
+      "R",
+      "L",
+      "W",
+      "D",
+      "C",
+      "G",
+      "A",
+      "N"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "Convolutional networks learn image features by competing to make and detect synthetic pictures.",
+    "subfield": "Unsupervised visual features",
+    "year": 2016,
+    "venue": "ICLR",
+    "authors": [
+      "Alec Radford",
+      "Luke Metz",
+      "Soumith Chintala"
+    ],
+    "firstAuthor": "Alec Radford",
+    "lastAuthor": "Soumith Chintala",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "In recent years, supervised ▧▧▧ has seen huge adoption in computer ▧▧▧ applications. Comparatively, ▧▧▧ CNNs has…",
+    "tldr": "Training adversarial image models was sensitive to architectural choices. The authors identify a convolutional design that learns useful visual representations. Its hidden features can support classification.",
+    "keyTakeaways": [
+      "Strided convolutions change resolution.",
+      "A generator maps noise to images.",
+      "Latent-space interpolation produces gradual visual changes."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1511.06434",
+    "pdfUrl": "https://arxiv.org/pdf/1511.06434"
+  },
+  {
+    "id": "1511.06581",
+    "slug": "dueling-dqn",
+    "title": "Dueling Network Architectures for Deep Reinforcement Learning",
+    "aliases": [
+      "Dueling DQN",
+      "Dueling Networks"
+    ],
+    "initials": [
+      "D",
+      "N",
+      "A",
+      "F",
+      "D",
+      "R",
+      "L"
+    ],
+    "domain": "Reinforcement learning",
+    "coreConcept": "An agent estimates how good a situation is separately from the advantage of each possible move.",
+    "subfield": "Action values",
+    "year": 2016,
+    "venue": "ICML",
+    "authors": [
+      "Ziyu Wang",
+      "Tom Schaul",
+      "Matteo Hessel",
+      "Hado van Hasselt",
+      "Marc Lanctot",
+      "Nando de Freitas"
+    ],
+    "firstAuthor": "Ziyu Wang",
+    "lastAuthor": "Nando de Freitas",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "In recent years there have been many successes ▧▧▧ using ▧▧▧ representations in ▧▧▧ many of these applications use conventional ▧▧▧…",
+    "tldr": "Some states are valuable regardless of the immediate action. The network uses separate streams for state value and relative action advantages. Combining them gives action values for decision-making.",
+    "keyTakeaways": [
+      "The streams share an encoder.",
+      "Advantages are centred when combined.",
+      "Learning a state value can inform many actions."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1511.06581",
+    "pdfUrl": "https://arxiv.org/pdf/1511.06581"
+  },
+  {
+    "id": "1512.00567",
+    "slug": "inception-v3",
+    "title": "Rethinking the Inception Architecture for Computer Vision",
+    "aliases": [
+      "Inception v3",
+      "InceptionV3"
+    ],
+    "initials": [
+      "R",
+      "T",
+      "I",
+      "A",
+      "F",
+      "C",
+      "V"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Large image filters are split into cheaper operations so a classifier can grow without matching compute costs.",
+    "subfield": "Efficient image classification",
+    "year": 2016,
+    "venue": "CVPR",
+    "authors": [
+      "Christian Szegedy",
+      "Vincent Vanhoucke",
+      "Sergey Ioffe",
+      "Jonathon Shlens",
+      "Zbigniew Wojna"
+    ],
+    "firstAuthor": "Christian Szegedy",
+    "lastAuthor": "Zbigniew Wojna",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Convolutional networks are at the core of most ▧▧▧ solutions for a wide ▧▧▧ of tasks. Since 2014 very deep convolutional…",
+    "tldr": "Wider image networks can become prohibitively expensive. The authors factorise convolutions and design careful reductions in grid size. They test how these choices change accuracy and cost.",
+    "keyTakeaways": [
+      "Asymmetric filters can replace square filters.",
+      "Grid reduction preserves useful channels.",
+      "Label smoothing regularises the classifier."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1512.00567",
+    "pdfUrl": "https://arxiv.org/pdf/1512.00567"
+  },
+  {
+    "id": "1605.07146",
+    "slug": "wide-resnet",
+    "title": "Wide Residual Networks",
+    "aliases": [
+      "Wide ResNet",
+      "WRN"
+    ],
+    "initials": [
+      "W",
+      "R",
+      "N"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Widening shortcut blocks can achieve strong image recognition with fewer sequential layers.",
+    "subfield": "Network width",
+    "year": 2016,
+    "venue": "BMVC",
+    "authors": [
+      "Sergey Zagoruyko",
+      "Nikos Komodakis"
+    ],
+    "firstAuthor": "Sergey Zagoruyko",
+    "lastAuthor": "Nikos Komodakis",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "Deep ▧▧▧ were shown to be able ▧▧▧ scale up to thousands of layers ▧▧▧ still have improving performance. However, each fraction…",
+    "tldr": "Very deep residual models increase the number of sequential operations. These experiments widen individual blocks instead. Moderately deep networks can train efficiently and still classify accurately.",
+    "keyTakeaways": [
+      "A width multiplier expands channels.",
+      "Depth and width have different costs.",
+      "The study also tests dropout inside blocks."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1605.07146",
+    "pdfUrl": "https://arxiv.org/pdf/1605.07146"
+  },
+  {
+    "id": "1607.06450",
+    "slug": "layernorm",
+    "title": "Layer Normalization",
+    "aliases": [
+      "LayerNorm"
+    ],
+    "initials": [
+      "L",
+      "N"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "Each example supplies its own normalisation statistics across the units in a layer.",
+    "subfield": "Activation normalisation",
+    "year": 2016,
+    "venue": "arXiv",
+    "authors": [
+      "Jimmy Lei Ba",
+      "Jamie Ryan Kiros",
+      "Geoffrey E. Hinton"
+    ],
+    "firstAuthor": "Jimmy Lei Ba",
+    "lastAuthor": "Geoffrey E. Hinton",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Training state-of-the-art, deep neural networks is computationally expensive. ▧▧▧ way to reduce the training time ▧▧▧ to normalize the activities of the neurons…",
+    "tldr": "Mini-batch statistics can be inconvenient in recurrent networks. This method uses a single example’s activations to compute a mean and variance. Its calculation works the same way at training and inference.",
+    "keyTakeaways": [
+      "Normalisation follows the feature dimension.",
+      "Learned gain and bias restore flexibility.",
+      "The method works with a batch of one."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1607.06450",
+    "pdfUrl": "https://arxiv.org/pdf/1607.06450"
+  },
+  {
+    "id": "1608.06993",
+    "slug": "densenet",
+    "title": "Densely Connected Convolutional Networks",
+    "aliases": [
+      "DenseNet"
+    ],
+    "initials": [
+      "D",
+      "C",
+      "C",
+      "N"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Every layer in a block receives the feature maps from all earlier layers in that block.",
+    "subfield": "Feature reuse",
+    "year": 2017,
+    "venue": "CVPR",
+    "authors": [
+      "Gao Huang",
+      "Zhuang Liu",
+      "Laurens van der Maaten",
+      "Kilian Q. Weinberger"
+    ],
+    "firstAuthor": "Gao Huang",
+    "lastAuthor": "Kilian Q. Weinberger",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Recent work has shown that ▧▧▧ can ▧▧▧ substantially deeper, more accurate, and efficient ▧▧▧ train if they contain shorter connections between…",
+    "tldr": "Image networks often relearn related features at different depths. This design concatenates earlier maps for each new layer. A small number of additional maps per layer can therefore suffice.",
+    "keyTakeaways": [
+      "Concatenation preserves earlier features.",
+      "Growth rate sets the new channels per layer.",
+      "Transition layers reduce spatial size."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1608.06993",
+    "pdfUrl": "https://arxiv.org/pdf/1608.06993"
+  },
+  {
+    "id": "1611.07004",
+    "slug": "pix2pix",
+    "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+    "aliases": [
+      "pix2pix"
+    ],
+    "initials": [
+      "I",
+      "T",
+      "W",
+      "C",
+      "A",
+      "N"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "Paired examples teach one generator to turn an outline, label map or monochrome image into a target picture.",
+    "subfield": "Paired image translation",
+    "year": 2017,
+    "venue": "CVPR",
+    "authors": [
+      "Phillip Isola",
+      "Jun-Yan Zhu",
+      "Tinghui Zhou",
+      "Alexei A. Efros"
+    ],
+    "firstAuthor": "Phillip Isola",
+    "lastAuthor": "Alexei A. Efros",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We investigate ▧▧▧ as a general-purpose ▧▧▧ to ▧▧▧ problems. These ▧▧▧ only learn the mapping from input image…",
+    "tldr": "Many image editing problems can be expressed as image translation. The researchers combine a pixel loss with a learned discriminator. The same design handles several different paired datasets.",
+    "keyTakeaways": [
+      "The discriminator judges patches.",
+      "Paired training images must correspond.",
+      "A reconstruction term anchors the output."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1611.07004",
+    "pdfUrl": "https://arxiv.org/pdf/1611.07004"
+  },
+  {
+    "id": "1603.04467",
+    "slug": "tensorflow",
+    "title": "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems",
+    "aliases": [
+      "TensorFlow"
+    ],
+    "initials": [
+      "T",
+      "L",
+      "M",
+      "L",
+      "O",
+      "H",
+      "D",
+      "S"
+    ],
+    "domain": "Machine learning systems",
+    "coreConcept": "A graph of mathematical operations can be divided between phones, processors and clusters.",
+    "subfield": "Distributed execution",
+    "year": 2016,
+    "venue": "arXiv",
+    "authors": [
+      "Martín Abadi",
+      "Ashish Agarwal",
+      "Paul Barham",
+      "Eugene Brevdo",
+      "Zhifeng Chen",
+      "Craig Citro",
+      "Greg S. Corrado",
+      "Andy Davis",
+      "Jeffrey Dean",
+      "Matthieu Devin",
+      "Sanjay Ghemawat",
+      "Ian Goodfellow",
+      "Andrew Harp",
+      "Geoffrey Irving",
+      "Michael Isard",
+      "Yangqing Jia",
+      "Rafal Jozefowicz",
+      "Lukasz Kaiser",
+      "Manjunath Kudlur",
+      "Josh Levenberg",
+      "Dan Mane",
+      "Rajat Monga",
+      "Sherry Moore",
+      "Derek Murray",
+      "Chris Olah",
+      "Mike Schuster",
+      "Jonathon Shlens",
+      "Benoit Steiner",
+      "Ilya Sutskever",
+      "Kunal Talwar",
+      "Paul Tucker",
+      "Vincent Vanhoucke",
+      "Vijay Vasudevan",
+      "Fernanda Viegas",
+      "Oriol Vinyals",
+      "Pete Warden",
+      "Martin Wattenberg",
+      "Martin Wicke",
+      "Yuan Yu",
+      "Xiaoqiang Zheng"
+    ],
+    "firstAuthor": "Martín Abadi",
+    "lastAuthor": "Xiaoqiang Zheng",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ is an interface for expressing ▧▧▧ and an implementation for executing such ▧▧▧ A computation expressed using ▧▧▧ can be…",
+    "tldr": "Research code often needs to run on different hardware. The authors represent computations as graphs whose nodes can be placed on different devices. One interface supports both model training and prediction.",
+    "keyTakeaways": [
+      "Graph edges carry tensors.",
+      "Operations can run on different machines.",
+      "Device placement separates an algorithm from its execution."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1603.04467",
+    "pdfUrl": "https://arxiv.org/pdf/1603.04467"
+  },
+  {
+    "id": "1611.01144",
+    "slug": "gumbel-softmax",
+    "title": "Categorical Reparameterization with Gumbel-Softmax",
+    "aliases": [
+      "Gumbel-Softmax",
+      "Concrete Relaxation"
+    ],
+    "initials": [
+      "C",
+      "R",
+      "W",
+      "G"
+    ],
+    "domain": "Optimisation",
+    "coreConcept": "A smooth approximation to choosing one category lets gradients pass through a sampling decision.",
+    "subfield": "Discrete latent variables",
+    "year": 2017,
+    "venue": "ICLR",
+    "authors": [
+      "Eric Jang",
+      "Shixiang Gu",
+      "Ben Poole"
+    ],
+    "firstAuthor": "Eric Jang",
+    "lastAuthor": "Ben Poole",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "▧▧▧ variables are a natural choice for representing ▧▧▧ structure in the world. However, stochastic ▧▧▧ networks rarely use ▧▧▧ latent variables due…",
+    "tldr": "Sampling a category is a discrete operation. This method adds noise to logits and applies a temperature-controlled soft choice. Training can gradually make samples resemble one-hot selections.",
+    "keyTakeaways": [
+      "Noise enables a reparameterised sample.",
+      "Temperature controls softness.",
+      "The relaxation allows ordinary backpropagation."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1611.01144",
+    "pdfUrl": "https://arxiv.org/pdf/1611.01144"
+  },
+  {
+    "id": "1703.06870",
+    "slug": "mask-r-cnn",
+    "title": "Mask R-CNN",
+    "aliases": [
+      "Mask R-CNN",
+      "Mask RCNN"
+    ],
+    "initials": [
+      "M",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A detector draws a separate pixel mask for each object alongside its box and class.",
+    "subfield": "Instance segmentation",
+    "year": 2017,
+    "venue": "ICCV",
+    "authors": [
+      "Kaiming He",
+      "Georgia Gkioxari",
+      "Piotr Dollár",
+      "Ross Girshick"
+    ],
+    "firstAuthor": "Kaiming He",
+    "lastAuthor": "Ross Girshick",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We present a conceptually simple, flexible, and general ▧▧▧ for object instance segmentation. Our approach ▧▧▧ detects objects in an image while simultaneously…",
+    "tldr": "A box alone cannot describe an object’s outline. The method adds a mask prediction branch to a region-based detector. Careful feature alignment improves the resulting boundaries.",
+    "keyTakeaways": [
+      "RoIAlign avoids coordinate rounding.",
+      "Mask prediction runs in parallel with classification.",
+      "Instances of the same class get separate masks."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1703.06870",
+    "pdfUrl": "https://arxiv.org/pdf/1703.06870"
+  },
+  {
+    "id": "1703.10593",
+    "slug": "cyclegan",
+    "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
+    "aliases": [
+      "CycleGAN"
+    ],
+    "initials": [
+      "U",
+      "I",
+      "T",
+      "U",
+      "C",
+      "A",
+      "N"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "Two image translators learn from unrelated collections by trying to reconstruct the starting image after a round trip.",
+    "subfield": "Unpaired image translation",
+    "year": 2017,
+    "venue": "ICCV",
+    "authors": [
+      "Jun-Yan Zhu",
+      "Taesung Park",
+      "Phillip Isola",
+      "Alexei A. Efros"
+    ],
+    "firstAuthor": "Jun-Yan Zhu",
+    "lastAuthor": "Alexei A. Efros",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "▧▧▧ is a class of vision and ▧▧▧ problems where the goal is to ▧▧▧ the mapping between an input image and…",
+    "tldr": "Paired examples are hard to obtain for many visual styles. A round-trip loss constrains translators in both directions. Adversarial training makes each output resemble its destination collection.",
+    "keyTakeaways": [
+      "Training sets need no matched pairs.",
+      "Two generators map in opposite directions.",
+      "Cycle consistency restricts possible mappings."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1703.10593",
+    "pdfUrl": "https://arxiv.org/pdf/1703.10593"
+  },
+  {
+    "id": "1704.04861",
+    "slug": "mobilenet",
+    "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+    "aliases": [
+      "MobileNet",
+      "MobileNets"
+    ],
+    "initials": [
+      "M",
+      "E",
+      "C",
+      "N",
+      "N",
+      "F",
+      "M",
+      "V",
+      "A"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A spatial filter runs separately on each channel before a cheap operation mixes the channels.",
+    "subfield": "On-device inference",
+    "year": 2017,
+    "venue": "arXiv",
+    "authors": [
+      "Andrew G. Howard",
+      "Menglong Zhu",
+      "Bo Chen",
+      "Dmitry Kalenichenko",
+      "Weijun Wang",
+      "Tobias Weyand",
+      "Marco Andreetto",
+      "Hartwig Adam"
+    ],
+    "firstAuthor": "Andrew G. Howard",
+    "lastAuthor": "Hartwig Adam",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We present a class of ▧▧▧ models called ▧▧▧ for ▧▧▧ and embedded ▧▧▧ are based on a streamlined architecture that…",
+    "tldr": "Full convolutions can be costly on mobile hardware. The authors separate spatial filtering from channel mixing. Width and resolution settings let designers trade accuracy for computation.",
+    "keyTakeaways": [
+      "Depthwise filters act on one channel.",
+      "Pointwise filters mix information.",
+      "Input resolution affects the cost of every layer."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1704.04861",
+    "pdfUrl": "https://arxiv.org/pdf/1704.04861"
+  },
+  {
+    "id": "1707.06347",
+    "slug": "ppo",
+    "title": "Proximal Policy Optimization Algorithms",
+    "aliases": [
+      "PPO"
+    ],
+    "initials": [
+      "P",
+      "P",
+      "O",
+      "A"
+    ],
+    "domain": "Reinforcement learning",
+    "coreConcept": "A clipped training objective limits how strongly an agent can favour a newly successful action in one update.",
+    "subfield": "Policy optimisation",
+    "year": 2017,
+    "venue": "arXiv",
+    "authors": [
+      "John Schulman",
+      "Filip Wolski",
+      "Prafulla Dhariwal",
+      "Alec Radford",
+      "Oleg Klimov"
+    ],
+    "firstAuthor": "John Schulman",
+    "lastAuthor": "Oleg Klimov",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We propose a new family of ▧▧▧ gradient ▧▧▧ for reinforcement learning, which alternate between ▧▧▧ data through interaction with the environment, and…",
+    "tldr": "Large policy updates can undo earlier learning. The authors cap the incentive to change action probabilities too far. Several rounds of optimisation can then reuse one batch of experience.",
+    "keyTakeaways": [
+      "The objective uses a probability ratio.",
+      "Clipping depends on the estimated advantage.",
+      "The method alternates sampling with optimisation."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1707.06347",
+    "pdfUrl": "https://arxiv.org/pdf/1707.06347"
+  },
+  {
+    "id": "1710.09829",
+    "slug": "capsnet",
+    "title": "Dynamic Routing Between Capsules",
+    "aliases": [
+      "CapsNet",
+      "Capsule Networks"
+    ],
+    "initials": [
+      "D",
+      "R",
+      "B",
+      "C"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Groups of neurons vote on the pose of a larger object and strengthen links when their predictions agree.",
+    "subfield": "Part and whole relationships",
+    "year": 2017,
+    "venue": "NeurIPS",
+    "authors": [
+      "Sara Sabour",
+      "Nicholas Frosst",
+      "Geoffrey E Hinton"
+    ],
+    "firstAuthor": "Sara Sabour",
+    "lastAuthor": "Geoffrey E Hinton",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "A ▧▧▧ is a group of neurons whose ▧▧▧ vector represents the instantiation parameters of ▧▧▧ specific type of entity such as an…",
+    "tldr": "A feature may carry both presence and pose. This architecture represents an entity with a vector and routes it to higher-level groups. Agreement between predictions determines the coupling strength.",
+    "keyTakeaways": [
+      "Vector length signals presence.",
+      "Orientation can encode pose.",
+      "Routing changes the contribution of a lower-level group."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1710.09829",
+    "pdfUrl": "https://arxiv.org/pdf/1710.09829"
+  },
+  {
+    "id": "1711.00937",
+    "slug": "vq-vae",
+    "title": "Neural Discrete Representation Learning",
+    "aliases": [
+      "VQ-VAE"
+    ],
+    "initials": [
+      "N",
+      "D",
+      "R",
+      "L"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "An encoder selects the nearest entry in a learned codebook to represent part of its input.",
+    "subfield": "Discrete image and audio codes",
+    "year": 2017,
+    "venue": "NeurIPS",
+    "authors": [
+      "Aaron van den Oord",
+      "Oriol Vinyals",
+      "Koray Kavukcuoglu"
+    ],
+    "firstAuthor": "Aaron van den Oord",
+    "lastAuthor": "Koray Kavukcuoglu",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "▧▧▧ useful representations without supervision remains a key ▧▧▧ in machine ▧▧▧ In this paper, ▧▧▧ propose a simple yet powerful generative model…",
+    "tldr": "Continuous codes are not the only option for generation. A learned table turns encoder outputs into discrete indices. A separate prior can learn sequences of those indices.",
+    "keyTakeaways": [
+      "Nearest-neighbour lookup selects a code.",
+      "A commitment loss trains the encoder.",
+      "The decoder reconstructs from selected embeddings."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1711.00937",
+    "pdfUrl": "https://arxiv.org/pdf/1711.00937"
+  },
+  {
+    "id": "1802.05957",
+    "slug": "spectral-norm",
+    "title": "Spectral Normalization for Generative Adversarial Networks",
+    "aliases": [
+      "Spectral Norm",
+      "SN-GAN"
+    ],
+    "initials": [
+      "S",
+      "N",
+      "F",
+      "G",
+      "A",
+      "N"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "Rescaling each discriminator weight matrix bounds how sharply its output can change.",
+    "subfield": "Adversarial training stability",
+    "year": 2018,
+    "venue": "ICLR",
+    "authors": [
+      "Takeru Miyato",
+      "Toshiki Kataoka",
+      "Masanori Koyama",
+      "Yuichi Yoshida"
+    ],
+    "firstAuthor": "Takeru Miyato",
+    "lastAuthor": "Yuichi Yoshida",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "One of the challenges in the study of ▧▧▧ is the instability of ▧▧▧ training. In this paper, we propose a…",
+    "tldr": "An unstable discriminator can make a generator hard to train. The authors normalise weights by an estimate of their largest singular value. This inexpensive constraint improves the behaviour of adversarial training.",
+    "keyTakeaways": [
+      "Power iteration estimates the spectral norm.",
+      "The operation acts on weight matrices.",
+      "The approach constrains sensitivity to inputs."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1802.05957",
+    "pdfUrl": "https://arxiv.org/pdf/1802.05957"
+  },
+  {
+    "id": "1803.01271",
+    "slug": "tcn",
+    "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+    "aliases": [
+      "TCN",
+      "Temporal Convolutional Networks"
+    ],
+    "initials": [
+      "A",
+      "E",
+      "E",
+      "O",
+      "G",
+      "C",
+      "A",
+      "R",
+      "N",
+      "F",
+      "S",
+      "M"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Stacks of causal filters with increasing gaps let a sequence model see far into the past.",
+    "subfield": "Sequence modelling",
+    "year": 2018,
+    "venue": "arXiv",
+    "authors": [
+      "Shaojie Bai",
+      "J. Zico Kolter",
+      "Vladlen Koltun"
+    ],
+    "firstAuthor": "Shaojie Bai",
+    "lastAuthor": "Vladlen Koltun",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "For most deep learning practitioners, ▧▧▧ is ▧▧▧ with ▧▧▧ Yet recent results ▧▧▧ that ▧▧▧ architectures can outperform ▧▧▧ ▧▧▧…",
+    "tldr": "Recurrent networks were widely used for sequences. The paper compares them with a simple temporal convolutional architecture on a range of tasks. Its effective memory often exceeds that of recurrent baselines.",
+    "keyTakeaways": [
+      "Causal padding prevents future leakage.",
+      "Dilation expands the receptive field.",
+      "Residual connections help train deep stacks."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1803.01271",
+    "pdfUrl": "https://arxiv.org/pdf/1803.01271"
+  },
+  {
+    "id": "1809.01999",
+    "slug": "world-models",
+    "title": "Recurrent World Models Facilitate Policy Evolution",
+    "aliases": [
+      "World Models",
+      "Recurrent World Models"
+    ],
+    "initials": [
+      "R",
+      "W",
+      "M",
+      "F",
+      "P",
+      "E"
+    ],
+    "domain": "Reinforcement learning",
+    "coreConcept": "An agent can practise inside a learned simulation of what its next observation might look like.",
+    "subfield": "Model-based control",
+    "year": 2018,
+    "venue": "NeurIPS",
+    "authors": [
+      "David Ha",
+      "Jürgen Schmidhuber"
+    ],
+    "firstAuthor": "David Ha",
+    "lastAuthor": "Jürgen Schmidhuber",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "A generative ▧▧▧ neural network is quickly trained ▧▧▧ an unsupervised manner to model popular ▧▧▧ learning environments through compressed spatio-temporal representations. The…",
+    "tldr": "A controller can be small if its input already captures useful history. The authors compress observations and model their dynamics. They test controllers trained in a learned version of an environment.",
+    "keyTakeaways": [
+      "A visual encoder compresses frames.",
+      "A recurrent model predicts latent dynamics.",
+      "Evolution optimises the controller."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1809.01999",
+    "pdfUrl": "https://arxiv.org/pdf/1809.01999"
+  },
+  {
+    "id": "1910.02054",
+    "slug": "zero",
+    "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+    "aliases": [
+      "ZeRO",
+      "Zero Redundancy Optimizer"
+    ],
+    "initials": [
+      "Z",
+      "M",
+      "O",
+      "T",
+      "T",
+      "T",
+      "P",
+      "M"
+    ],
+    "domain": "Machine learning systems",
+    "coreConcept": "Workers split training state between them so each device can stop keeping a full duplicate.",
+    "subfield": "Distributed training memory",
+    "year": 2020,
+    "venue": "SC",
+    "authors": [
+      "Samyam Rajbhandari",
+      "Jeff Rasley",
+      "Olatunji Ruwase",
+      "Yuxiong He"
+    ],
+    "firstAuthor": "Samyam Rajbhandari",
+    "lastAuthor": "Yuxiong He",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "Large deep learning ▧▧▧ offer significant accuracy gains, ▧▧▧ billions to trillions of parameters ▧▧▧ challenging. Existing solutions such as data and…",
+    "tldr": "Data-parallel workers normally store redundant copies of training state. This work partitions those copies across devices. Progressively partitioning more state makes much larger models fit.",
+    "keyTakeaways": [
+      "Optimiser state can be sharded first.",
+      "Gradients and parameters can also be partitioned.",
+      "Communication and memory costs depend on the stage."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1910.02054",
+    "pdfUrl": "https://arxiv.org/pdf/1910.02054"
+  },
+  {
+    "id": "1811.11168",
+    "slug": "dcnv2",
+    "title": "Deformable ConvNets v2: More Deformable, Better Results",
+    "aliases": [
+      "DCNv2",
+      "Deformable ConvNets v2"
+    ],
+    "initials": [
+      "D",
+      "C",
+      "V",
+      "M",
+      "D",
+      "B",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A visual filter learns both where to sample and how much weight to give each sampled location.",
+    "subfield": "Adaptive spatial sampling",
+    "year": 2019,
+    "venue": "CVPR",
+    "authors": [
+      "Xizhou Zhu",
+      "Han Hu",
+      "Stephen Lin",
+      "Jifeng Dai"
+    ],
+    "firstAuthor": "Xizhou Zhu",
+    "lastAuthor": "Jifeng Dai",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "The superior performance of ▧▧▧ Convolutional Networks arises ▧▧▧ its ability to adapt to the ▧▧▧ variations of objects. Through an examination of…",
+    "tldr": "Fixed filters may cover irrelevant parts of an image. The authors extend deformable sampling with learned modulation. They also use a stronger training signal to focus features on the object.",
+    "keyTakeaways": [
+      "Offsets move sampling positions.",
+      "Modulation scales each sample.",
+      "The study evaluates detection and segmentation."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1811.11168",
+    "pdfUrl": "https://arxiv.org/pdf/1811.11168"
+  },
+  {
+    "id": "1905.11946",
+    "slug": "efficientnet",
+    "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+    "aliases": [
+      "EfficientNet"
+    ],
+    "initials": [
+      "E",
+      "R",
+      "M",
+      "S",
+      "F",
+      "C",
+      "N",
+      "N"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A single scaling rule increases network depth, width and image resolution together.",
+    "subfield": "Model scaling",
+    "year": 2019,
+    "venue": "ICML",
+    "authors": [
+      "Mingxing Tan",
+      "Quoc V. Le"
+    ],
+    "firstAuthor": "Mingxing Tan",
+    "lastAuthor": "Quoc V. Le",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ (ConvNets) are commonly developed at ▧▧▧ fixed resource budget, and then scaled ▧▧▧ for better accuracy if more resources are…",
+    "tldr": "Increasing only one network dimension can waste compute. The authors search for a baseline and balance three dimensions as the budget grows. The resulting network family covers several resource limits.",
+    "keyTakeaways": [
+      "A compound coefficient controls scaling.",
+      "Resolution affects the detail available.",
+      "The method starts from a searched baseline."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1905.11946",
+    "pdfUrl": "https://arxiv.org/pdf/1905.11946"
+  },
+  {
+    "id": "1906.08237",
+    "slug": "xlnet",
+    "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+    "aliases": [
+      "XLNet"
+    ],
+    "initials": [
+      "X",
+      "G",
+      "A",
+      "P",
+      "F",
+      "L",
+      "U"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "A model predicts words in many different orders while the words keep their original sentence positions.",
+    "subfield": "Language pretraining",
+    "year": 2019,
+    "venue": "NeurIPS",
+    "authors": [
+      "Zhilin Yang",
+      "Zihang Dai",
+      "Yiming Yang",
+      "Jaime Carbonell",
+      "Ruslan Salakhutdinov",
+      "Quoc V. Le"
+    ],
+    "firstAuthor": "Zhilin Yang",
+    "lastAuthor": "Quoc V. Le",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "With the capability of modeling bidirectional contexts, denoising ▧▧▧ based ▧▧▧ like BERT achieves better ▧▧▧ than ▧▧▧ approaches based on ▧▧▧ ▧▧▧…",
+    "tldr": "Left-to-right prediction limits the context available to a word. Different prediction orders expose context from both sides across training. A two-stream design keeps the target word hidden.",
+    "keyTakeaways": [
+      "Factorisation order varies across examples.",
+      "Position order stays fixed.",
+      "Separate streams distinguish content from prediction queries."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1906.08237",
+    "pdfUrl": "https://arxiv.org/pdf/1906.08237"
+  },
+  {
+    "id": "1907.11692",
+    "slug": "roberta",
+    "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+    "aliases": [
+      "RoBERTa"
+    ],
+    "initials": [
+      "R",
+      "A",
+      "R",
+      "O",
+      "B",
+      "P",
+      "A"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "More data, changing masks and longer training substantially improve an existing bidirectional language model.",
+    "subfield": "Language pretraining recipes",
+    "year": 2019,
+    "venue": "arXiv",
+    "authors": [
+      "Yinhan Liu",
+      "Myle Ott",
+      "Naman Goyal",
+      "Jingfei Du",
+      "Mandar Joshi",
+      "Danqi Chen",
+      "Omer Levy",
+      "Mike Lewis",
+      "Luke Zettlemoyer",
+      "Veselin Stoyanov"
+    ],
+    "firstAuthor": "Yinhan Liu",
+    "lastAuthor": "Veselin Stoyanov",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "Language model ▧▧▧ has led to significant performance ▧▧▧ but careful comparison between different approaches ▧▧▧ challenging. Training is computationally expensive, often done…",
+    "tldr": "Apparent architectural improvements can depend on how a baseline was trained. The authors revisit the training recipe under controlled comparisons. They obtain stronger results while keeping the main encoder design.",
+    "keyTakeaways": [
+      "Masks vary between presentations.",
+      "Training omits next-sentence prediction.",
+      "Batch size and training duration both matter."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1907.11692",
+    "pdfUrl": "https://arxiv.org/pdf/1907.11692"
+  },
+  {
+    "id": "1910.10683",
+    "slug": "t5",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "aliases": [
+      "T5",
+      "Text-to-Text Transfer Transformer"
+    ],
+    "initials": [
+      "E",
+      "T",
+      "L",
+      "O",
+      "T",
+      "L",
+      "W",
+      "A",
+      "U",
+      "T",
+      "T"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Translation, classification and summarisation all become tasks that read text and write text.",
+    "subfield": "Transfer learning",
+    "year": 2020,
+    "venue": "JMLR",
+    "authors": [
+      "Colin Raffel",
+      "Noam Shazeer",
+      "Adam Roberts",
+      "Katherine Lee",
+      "Sharan Narang",
+      "Michael Matena",
+      "Yanqi Zhou",
+      "Wei Li",
+      "Peter J. Liu"
+    ],
+    "firstAuthor": "Colin Raffel",
+    "lastAuthor": "Peter J. Liu",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "▧▧▧ where a model is first pre-trained ▧▧▧ a data-rich task before being fine-tuned ▧▧▧ a downstream task, has emerged as a…",
+    "tldr": "Language tasks often need different output layers. The paper tests a shared text-to-text format across many tasks. A large cleaned web corpus supports systematic pretraining experiments.",
+    "keyTakeaways": [
+      "A text prefix identifies the task.",
+      "Span corruption supplies a training objective.",
+      "Classification labels are generated as text."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1910.10683",
+    "pdfUrl": "https://arxiv.org/pdf/1910.10683"
+  },
+  {
+    "id": "1911.05722",
+    "slug": "moco",
+    "title": "Momentum Contrast for Unsupervised Visual Representation Learning",
+    "aliases": [
+      "MoCo",
+      "Momentum Contrast"
+    ],
+    "initials": [
+      "M",
+      "C",
+      "F",
+      "U",
+      "V",
+      "R",
+      "L"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A queue of earlier image representations supplies many comparison examples without a huge training batch.",
+    "subfield": "Self-supervised image features",
+    "year": 2020,
+    "venue": "CVPR",
+    "authors": [
+      "Kaiming He",
+      "Haoqi Fan",
+      "Yuxin Wu",
+      "Saining Xie",
+      "Ross Girshick"
+    ],
+    "firstAuthor": "Kaiming He",
+    "lastAuthor": "Ross Girshick",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We present ▧▧▧ for ▧▧▧ From a perspective on contrastive ▧▧▧ as dictionary look-up, we build a dynamic…",
+    "tldr": "Contrastive learning benefits from many examples to compare. A slowly updated encoder keeps queued representations reasonably consistent. This allows the dictionary size to exceed the mini-batch size.",
+    "keyTakeaways": [
+      "A moving average updates the key encoder.",
+      "A queue holds negative examples.",
+      "Two views of one image form a positive pair."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/1911.05722",
+    "pdfUrl": "https://arxiv.org/pdf/1911.05722"
+  },
+  {
+    "id": "2002.05709",
+    "slug": "simclr",
+    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "aliases": [
+      "SimCLR"
+    ],
+    "initials": [
+      "A",
+      "S",
+      "F",
+      "F",
+      "C",
+      "L",
+      "O",
+      "V",
+      "R"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Two altered views of the same photograph are pulled together in a learned space.",
+    "subfield": "Self-supervised image learning",
+    "year": 2020,
+    "venue": "ICML",
+    "authors": [
+      "Ting Chen",
+      "Simon Kornblith",
+      "Mohammad Norouzi",
+      "Geoffrey Hinton"
+    ],
+    "firstAuthor": "Ting Chen",
+    "lastAuthor": "Geoffrey Hinton",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "This paper presents ▧▧▧ a ▧▧▧ for ▧▧▧ of ▧▧▧ We simplify ▧▧▧ proposed ▧▧▧ self-supervised ▧▧▧ algorithms without requiring…",
+    "tldr": "An image does not need a human label to supply supervision. The authors use augmented views to define pairs and compare them with other examples. A projection head improves the learned representations.",
+    "keyTakeaways": [
+      "Cropping and colour changes shape the task.",
+      "A nonlinear head separates training and evaluation spaces.",
+      "Larger batches supply more comparisons."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2002.05709",
+    "pdfUrl": "https://arxiv.org/pdf/2002.05709"
+  },
+  {
+    "id": "2005.14165",
+    "slug": "gpt-3",
+    "title": "Language Models are Few-Shot Learners",
+    "aliases": [
+      "GPT-3",
+      "GPT3"
+    ],
+    "initials": [
+      "L",
+      "M",
+      "A",
+      "F",
+      "L"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "A large text predictor can infer a task from a few demonstrations written into its input.",
+    "subfield": "In-context learning",
+    "year": 2020,
+    "venue": "NeurIPS",
+    "authors": [
+      "Tom B. Brown",
+      "Benjamin Mann",
+      "Nick Ryder",
+      "Melanie Subbiah",
+      "Jared Kaplan",
+      "Prafulla Dhariwal",
+      "Arvind Neelakantan",
+      "Pranav Shyam",
+      "Girish Sastry",
+      "Amanda Askell",
+      "Sandhini Agarwal",
+      "Ariel Herbert-Voss",
+      "Gretchen Krueger",
+      "Tom Henighan",
+      "Rewon Child",
+      "Aditya Ramesh",
+      "Daniel M. Ziegler",
+      "Jeffrey Wu",
+      "Clemens Winter",
+      "Christopher Hesse",
+      "Mark Chen",
+      "Eric Sigler",
+      "Mateusz Litwin",
+      "Scott Gray",
+      "Benjamin Chess",
+      "Jack Clark",
+      "Christopher Berner",
+      "Sam McCandlish",
+      "Alec Radford",
+      "Ilya Sutskever",
+      "Dario Amodei"
+    ],
+    "firstAuthor": "Tom B. Brown",
+    "lastAuthor": "Dario Amodei",
+    "citationsLabel": "50,000+ citations",
+    "redactedAbstract": "Recent work has demonstrated substantial gains on many ▧▧▧ tasks and benchmarks by pre-training on ▧▧▧ large corpus of text followed by fine-tuning…",
+    "tldr": "Training a separate model for each task takes data and time. The paper measures what a large language model can do with instructions and examples in its prompt. Many tasks improve without updating the weights.",
+    "keyTakeaways": [
+      "Prompts can contain zero, one or several examples.",
+      "Scale changes performance across tasks.",
+      "The authors also study benchmark contamination."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2005.14165",
+    "pdfUrl": "https://arxiv.org/pdf/2005.14165"
+  },
+  {
+    "id": "2005.12872",
+    "slug": "detr",
+    "title": "End-to-End Object Detection with Transformers",
+    "aliases": [
+      "DETR"
+    ],
+    "initials": [
+      "E",
+      "O",
+      "D",
+      "W",
+      "T"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "A detector treats all objects in an image as an unordered set and matches predictions to labels during training.",
+    "subfield": "Set prediction for detection",
+    "year": 2020,
+    "venue": "ECCV",
+    "authors": [
+      "Nicolas Carion",
+      "Francisco Massa",
+      "Gabriel Synnaeve",
+      "Nicolas Usunier",
+      "Alexander Kirillov",
+      "Sergey Zagoruyko"
+    ],
+    "firstAuthor": "Nicolas Carion",
+    "lastAuthor": "Sergey Zagoruyko",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We present a new method that views ▧▧▧ as a direct set prediction problem. ▧▧▧ approach streamlines the ▧▧▧ pipeline, effectively removing…",
+    "tldr": "Traditional detectors rely on several hand-designed processing stages. A fixed group of learned queries instead predicts a set of boxes directly. A matching loss gives each labelled object one corresponding prediction.",
+    "keyTakeaways": [
+      "Queries compete for object assignments.",
+      "Unmatched predictions learn a no-object class.",
+      "Matching removes the need for duplicate suppression."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2005.12872",
+    "pdfUrl": "https://arxiv.org/pdf/2005.12872"
+  },
+  {
+    "id": "2004.04906",
+    "slug": "dpr",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "aliases": [
+      "DPR",
+      "Dense Passage Retrieval"
+    ],
+    "initials": [
+      "D",
+      "P",
+      "R",
+      "F",
+      "O",
+      "Q",
+      "A"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Separate encoders turn questions and passages into vectors so relevant evidence can be found by similarity.",
+    "subfield": "Open-domain question answering",
+    "year": 2020,
+    "venue": "EMNLP",
+    "authors": [
+      "Vladimir Karpukhin",
+      "Barlas Oğuz",
+      "Sewon Min",
+      "Patrick Lewis",
+      "Ledell Wu",
+      "Sergey Edunov",
+      "Danqi Chen",
+      "Wen-tau Yih"
+    ],
+    "firstAuthor": "Vladimir Karpukhin",
+    "lastAuthor": "Wen-tau Yih",
+    "citationsLabel": "5,000+ citations",
+    "redactedAbstract": "▧▧▧ relies on efficient ▧▧▧ select candidate contexts, where traditional sparse ▧▧▧ space models, such as TF-IDF or BM25…",
+    "tldr": "Question answering often begins with finding a passage. The researchers train a question encoder and passage encoder on matching pairs. Passage vectors can be computed in advance for fast lookup.",
+    "keyTakeaways": [
+      "A dot product measures relevance.",
+      "Other passages in a batch serve as negatives.",
+      "A reader can use the retrieved evidence."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2004.04906",
+    "pdfUrl": "https://arxiv.org/pdf/2004.04906"
+  },
+  {
+    "id": "2105.01601",
+    "slug": "mlp-mixer",
+    "title": "MLP-Mixer: An all-MLP Architecture for Vision",
+    "aliases": [
+      "MLP-Mixer",
+      "Mixer"
+    ],
+    "initials": [
+      "M",
+      "A",
+      "A",
+      "A",
+      "F",
+      "V"
+    ],
+    "domain": "Computer vision",
+    "coreConcept": "Alternating layers mix information across image patches and across channels using ordinary fully connected networks.",
+    "subfield": "Patch-based image classification",
+    "year": 2021,
+    "venue": "NeurIPS",
+    "authors": [
+      "Ilya Tolstikhin",
+      "Neil Houlsby",
+      "Alexander Kolesnikov",
+      "Lucas Beyer",
+      "Xiaohua Zhai",
+      "Thomas Unterthiner",
+      "Jessica Yung",
+      "Andreas Steiner",
+      "Daniel Keysers",
+      "Jakob Uszkoreit",
+      "Mario Lucic",
+      "Alexey Dosovitskiy"
+    ],
+    "firstAuthor": "Ilya Tolstikhin",
+    "lastAuthor": "Alexey Dosovitskiy",
+    "citationsLabel": "1,000+ citations",
+    "redactedAbstract": "Convolutional Neural Networks (CNNs) are the go-to model ▧▧▧ computer ▧▧▧ Recently, attention-based networks, such ▧▧▧ the ▧▧▧ Transformer, have also become popular…",
+    "tldr": "Vision models commonly use attention or convolutions. This experiment uses two kinds of multilayer perceptron instead. It tests how far a simple design can go with enough training data.",
+    "keyTakeaways": [
+      "Images are divided into patches.",
+      "Token mixing exchanges spatial information.",
+      "Channel mixing changes features at each patch."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2105.01601",
+    "pdfUrl": "https://arxiv.org/pdf/2105.01601"
+  },
+  {
+    "id": "2112.10752",
+    "slug": "latent-diffusion",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "aliases": [
+      "Latent Diffusion",
+      "LDM",
+      "Stable Diffusion"
+    ],
+    "initials": [
+      "H",
+      "I",
+      "S",
+      "W",
+      "L",
+      "D",
+      "M"
+    ],
+    "domain": "Generative models",
+    "coreConcept": "A generator removes noise in a compressed image representation before converting the result back to pixels.",
+    "subfield": "Text-conditioned image synthesis",
+    "year": 2022,
+    "venue": "CVPR",
+    "authors": [
+      "Robin Rombach",
+      "Andreas Blattmann",
+      "Dominik Lorenz",
+      "Patrick Esser",
+      "Björn Ommer"
+    ],
+    "firstAuthor": "Robin Rombach",
+    "lastAuthor": "Björn Ommer",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "By decomposing the ▧▧▧ formation process into a ▧▧▧ application of denoising autoencoders, ▧▧▧ achieve state-of-the-art ▧▧▧ results on ▧▧▧ data…",
+    "tldr": "Running many denoising steps at full image resolution is expensive. An encoder first compresses the image into a smaller space. The generative model works there and a decoder reconstructs the final picture.",
+    "keyTakeaways": [
+      "Compression cuts spatial computation.",
+      "Cross-attention introduces conditioning information.",
+      "A pretrained autoencoder handles pixel reconstruction."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2112.10752",
+    "pdfUrl": "https://arxiv.org/pdf/2112.10752"
+  },
+  {
+    "id": "2201.11903",
+    "slug": "chain-of-thought",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "aliases": [
+      "Chain-of-Thought",
+      "CoT"
+    ],
+    "initials": [
+      "C",
+      "P",
+      "E",
+      "R",
+      "I",
+      "L",
+      "L",
+      "M"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Worked examples include intermediate reasoning so a model can imitate the steps before giving its answer.",
+    "subfield": "Reasoning prompts",
+    "year": 2022,
+    "venue": "NeurIPS",
+    "authors": [
+      "Jason Wei",
+      "Xuezhi Wang",
+      "Dale Schuurmans",
+      "Maarten Bosma",
+      "Brian Ichter",
+      "Fei Xia",
+      "Ed Chi",
+      "Quoc Le",
+      "Denny Zhou"
+    ],
+    "firstAuthor": "Jason Wei",
+    "lastAuthor": "Denny Zhou",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We explore how generating a chain of thought ▧▧▧ a series of intermediate ▧▧▧ steps ▧▧▧ significantly improves the ability of ▧▧▧ ▧▧▧…",
+    "tldr": "A direct answer gives little guidance on multi-step questions. The authors add worked reasoning to example prompts. Large language models then improve on several arithmetic and symbolic tasks.",
+    "keyTakeaways": [
+      "Demonstrations include intermediate steps.",
+      "The approach uses prompting without weight updates.",
+      "The benefit depends on model size and task."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2201.11903",
+    "pdfUrl": "https://arxiv.org/pdf/2201.11903"
+  },
+  {
+    "id": "2302.13971",
+    "slug": "llama",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "aliases": [
+      "LLaMA",
+      "Llama 1"
+    ],
+    "initials": [
+      "L",
+      "O",
+      "A",
+      "E",
+      "F",
+      "L",
+      "M"
+    ],
+    "domain": "Natural language processing",
+    "coreConcept": "Training smaller language models on more publicly available text can improve performance at a given inference cost.",
+    "subfield": "Language model training",
+    "year": 2023,
+    "venue": "arXiv",
+    "authors": [
+      "Hugo Touvron",
+      "Thibaut Lavril",
+      "Gautier Izacard",
+      "Xavier Martinet",
+      "Marie-Anne Lachaux",
+      "Timothée Lacroix",
+      "Baptiste Rozière",
+      "Naman Goyal",
+      "Eric Hambro",
+      "Faisal Azhar",
+      "Aurelien Rodriguez",
+      "Armand Joulin",
+      "Edouard Grave",
+      "Guillaume Lample"
+    ],
+    "firstAuthor": "Hugo Touvron",
+    "lastAuthor": "Guillaume Lample",
+    "citationsLabel": "10,000+ citations",
+    "redactedAbstract": "We introduce ▧▧▧ a collection of ▧▧▧ ranging from 7B to 65B parameters. ▧▧▧ train our ▧▧▧ on trillions of tokens…",
+    "tldr": "A bigger model costs more to use for every generated token. This project trains several sizes for longer on a mixture of public datasets. The results illustrate a trade-off between training cost and later use.",
+    "keyTakeaways": [
+      "The family spans multiple parameter counts.",
+      "Training tokens matter alongside model size.",
+      "Evaluation includes reasoning and code benchmarks."
+    ],
+    "arxivUrl": "https://arxiv.org/abs/2302.13971",
+    "pdfUrl": "https://arxiv.org/pdf/2302.13971"
+  }
+]

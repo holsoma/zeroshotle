@@ -1,0 +1,7 @@
+.shots*
+.qa
+docs/screenshots
+test-results
+playwright-report
+.git
+.env*
