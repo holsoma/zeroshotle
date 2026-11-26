@@ -3,7 +3,7 @@ import { site } from "@/lib/catalogue";
 export const metadata = {
   title: "About the bar",
   description:
-    "How Zero-Shot works, where its name comes from and how to turn a missed guess into a reading habit.",
+    "How zeroshotle works, where its name comes from and how to turn a missed guess into a reading habit.",
   alternates: { canonical: "/about" },
 };
 export default function About() {
@@ -22,14 +22,15 @@ export default function About() {
         <h2>From acronym to paper</h2>
         <p>
           You might recognise BERT, CLIP or LoRA before you could name the paper
-          or explain its idea. Zero-Shot starts in that gap. Guess a paper,
+          or explain its idea. zeroshotle starts in that gap. Guess a paper,
           discover what it changed, then open the original while the question is
           still fresh.
         </p>
       </section>
       <section>
-        <h2>Why “Zero-Shot”?</h2>
+        <h2>Why “zeroshotle”?</h2>
         <p>
+          The name combines zero-shot learning with a Wordle-style daily puzzle.
           In machine learning, a zero-shot prompt asks for an answer without
           showing worked examples. Here, your opening clues are the initials,
           the field and the idea. Solve from those and the bartender leaves all

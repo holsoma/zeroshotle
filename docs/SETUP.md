@@ -14,6 +14,6 @@ All four values enable account features. A connection failure leaves the local c
 
 ## Deploy to Vercel
 
-Import the public `holsoma/zeroshot` repository as a Next.js project. Use the repository root and the default build command. The production project uses `zeroshot-lac.vercel.app`. Use a separate GitHub OAuth app with the production homepage and `https://zeroshot-lac.vercel.app/api/auth/callback/github` callback. Configure its credentials, the Auth.js secret and the migrated database in Vercel, then deploy. The guest deployment works with none of those values.
+Import the public `holsoma/zeroshotle` repository as a Next.js project. Use the repository root and the default build command. The production project uses `zeroshotle.vercel.app`. Use a separate GitHub OAuth app with the production homepage and `https://zeroshotle.vercel.app/api/auth/callback/github` callback. Configure its credentials, the Auth.js secret and the migrated database in Vercel, then deploy. The guest deployment works with none of those values.
 
 If the project uses a different hostname, set `NEXT_PUBLIC_SITE_URL` to its origin and update the GitHub callback before publishing links. Check a guest solve, reload, share, login and a second device against the deployed origin.

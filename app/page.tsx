@@ -1,6 +1,6 @@
 import { Game } from "@/components/Game";
 export const metadata = {
-  title: "Zero-Shot | The daily paper puzzle",
+  title: "zeroshotle | The daily paper puzzle",
   alternates: { canonical: "/" },
 };
 export default async function Home({

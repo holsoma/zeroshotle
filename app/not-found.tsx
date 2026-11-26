@@ -2,7 +2,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Page not found",
   description:
-    "This page is missing. Return to the daily Zero-Shot paper puzzle.",
+    "This page is missing. Return to the daily zeroshotle paper puzzle.",
 };
 export default function Missing() {
   return (

@@ -1,4 +1,4 @@
-# Zero-Shot
+# zeroshotle
 
 A daily guessing game for people who recognise machine learning papers by name and want a reason to read them.
 

@@ -150,5 +150,5 @@ export function stats(p: Progress, today: number) {
 export function shareText(n: number, r: Round) {
   const { won, shots, daily } = result(n, r);
   const cells = r.turns.map((t) => (t.guess === paperFor(n).id ? "✅" : "🥃"));
-  return `Zero-Shot #${String(n).padStart(2, "0")}${daily ? "" : " (practice)"} · ${won ? "Solved in " + shots + " shot" + (shots === 1 ? "" : "s") : "Closing time"}\n${[...cells, ...Array(6 - cells.length).fill("⬛")].join(" ")}\n${site.url}/?round=${n}`;
+  return `zeroshotle #${String(n).padStart(2, "0")}${daily ? "" : " (practice)"} · ${won ? "Solved in " + shots + " shot" + (shots === 1 ? "" : "s") : "Closing time"}\n${[...cells, ...Array(6 - cells.length).fill("⬛")].join(" ")}\n${site.url}/?round=${n}`;
 }

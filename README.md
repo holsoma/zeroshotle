@@ -1,18 +1,18 @@
 <div align="center">
 
-<a href="https://zeroshot-lac.vercel.app"><img src="app/icon.svg" width="80" height="80" alt="A pixel-art shot glass filled with amber liquid"></a>
+<a href="https://zeroshotle.vercel.app"><img src="public/brand/zeroshotle-github-icon.png" width="80" height="80" alt="A pixel-art shot glass filled with amber liquid"></a>
 
-# Zero-Shot
+# zeroshotle
 
 ### Can you name the paper before the first pour?
 
 Guess a landmark machine learning paper from its title initials, research field and central idea.
 
-[![Checks](https://img.shields.io/github/actions/workflow/status/holsoma/zeroshot/checks.yml?branch=main&style=flat&label=Checks&labelColor=282019&color=eeb25e)](https://github.com/holsoma/zeroshot/actions/workflows/checks.yml)
+[![Checks](https://img.shields.io/github/actions/workflow/status/holsoma/zeroshotle/checks.yml?branch=main&style=flat&label=Checks&labelColor=282019&color=eeb25e)](https://github.com/holsoma/zeroshotle/actions/workflows/checks.yml)
 [![60 papers](https://img.shields.io/badge/Papers-60-eeb25e?style=flat&labelColor=282019)](#the-papers)
 [![Licence MIT](https://img.shields.io/badge/Licence-MIT-eeb25e?style=flat&labelColor=282019)](LICENSE)
 
-[Play Zero-Shot](https://zeroshot-lac.vercel.app) · [Features](#features) · [Setup guide](docs/SETUP.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/holsoma/zeroshot/issues)
+[Play zeroshotle](https://zeroshotle.vercel.app) · [Features](#features) · [Setup guide](docs/SETUP.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/holsoma/zeroshotle/issues)
 
 </div>
 
@@ -25,7 +25,7 @@ Guess a landmark machine learning paper from its title initials, research field 
 
 ## Why a bar?
 
-You can know an acronym for years without reading the paper behind it. Zero-Shot gives you a reason to open the original while the question is fresh. In machine learning, a zero-shot prompt provides no worked examples. At this bar, a first-guess solve leaves every glass empty. A missed guess buys another clue and the student bartender pours another shot.
+You can know an acronym for years without reading the paper behind it. zeroshotle gives you a reason to open the original while the question is fresh. In machine learning, a zero-shot prompt provides no worked examples. At this bar, a first-guess solve leaves every glass empty. A missed guess buys another clue and the student bartender pours another shot.
 
 ## Features
 

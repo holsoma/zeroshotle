@@ -17,14 +17,14 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Zero-Shot | The daily paper puzzle",
-    template: "%s | Zero-Shot",
+    default: "zeroshotle | The daily paper puzzle",
+    template: "%s | zeroshotle",
   },
   description,
   openGraph: {
     type: "website",
-    siteName: "Zero-Shot",
-    title: "Zero-Shot",
+    siteName: "zeroshotle",
+    title: "zeroshotle",
     description,
     images: ["/og.png"],
   },
@@ -51,7 +51,7 @@ export default async function Layout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "VideoGame",
-              name: "Zero-Shot",
+              name: "zeroshotle",
               url: site.url,
               applicationCategory: "Game",
               gamePlatform: "Web browser",
@@ -71,7 +71,7 @@ export default async function Layout({
         <footer>
           <div className="shell">
             <span>
-              <Icon name="glass" size={16} /> Zero-Shot
+              <Icon name="glass" size={16} /> zeroshotle
             </span>
             <span>
               <Icon name="clock" size={14} /> New round at 00:00 GMT+8

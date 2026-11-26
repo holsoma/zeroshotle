@@ -13,9 +13,9 @@ export function Nav() {
   return (
     <header className="header">
       <div className="shell navrow">
-        <Link className="brand" href="/" aria-label="Zero-Shot home">
+        <Link className="brand" href="/" aria-label="zeroshotle home">
           <Icon name="glass" size={33} />
-          Zero-Shot
+          zeroshotle
         </Link>
         <nav aria-label="Main navigation">
           {[
